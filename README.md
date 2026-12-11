@@ -50,7 +50,7 @@ Listings are free and ranks are unsponsored.
 
 | Rank | API Relay Name | GPT&nbsp;6.2&nbsp;Sol<br>In/Out | vs.&nbsp;OpenAI<br>List&nbsp;Price | Opus&nbsp;5.5<br>In/Out | vs.&nbsp;Anthropic<br>List&nbsp;Price | Cache&nbsp;Hit | Model&nbsp;Check | Feedback |
 |:---:|:---|---:|---:|---:|---:|:---:|:---:|:---:|
-| ⭐&nbsp;**001** | **API&nbsp;Station**<br>[www.api-station.com](<https://www.api-station.com>) | &#36;0.18/&#36;0.90 | Save&nbsp;91.0% | &#36;0.48/&#36;2.40 | Save&nbsp;88.0% | Very&nbsp;High | Real | Excellent |
+| ⭐&nbsp;**001** | **API&nbsp;Station**<br>[api-station.com](<https://www.api-station.com>) | &#36;0.18/&#36;0.90 | Save&nbsp;91.0% | &#36;0.48/&#36;2.40 | Save&nbsp;88.0% | Very&nbsp;High | Real | Excellent |
 | ⭐&nbsp;**002** | **Aiberm**<br>[www.aiberm.com](<https://www.aiberm.com>) | &#36;0.26/&#36;1.30 | Save&nbsp;87.0% | &#36;2.94/&#36;14.72 | Save&nbsp;26.5% | Very&nbsp;High | Real | Excellent |
 | ⭐&nbsp;**003** | **UnoRouter**<br>[unorouter.com](<https://unorouter.com>) | &#36;0.28/&#36;1.40 | Save&nbsp;86.0% | &#36;0.89/&#36;4.47 | Save&nbsp;77.8% | Very&nbsp;High | Real | Excellent |
 | ⭐&nbsp;**004** | **AIMaker**<br>[www.aimaker.cloud](<https://www.aimaker.cloud>) | &#36;0.32/&#36;1.59 | Save&nbsp;84.1% | &#36;0.62/&#36;3.12 | Save&nbsp;84.4% | Very&nbsp;High | Real | Excellent |
