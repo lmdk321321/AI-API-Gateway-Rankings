@@ -54,7 +54,7 @@ Listings are free and ranks are unsponsored.
 | ⭐&nbsp;**002** | **Aiberm**<br>[www.aiberm.com](<https://www.aiberm.com>) | &#36;0.26/&#36;1.30 | Save&nbsp;87.0% | &#36;2.94/&#36;14.72 | Save&nbsp;26.5% | Very&nbsp;High | Real | Excellent |
 | ⭐&nbsp;**003** | **UnoRouter**<br>[unorouter.com](<https://unorouter.com>) | &#36;0.28/&#36;1.40 | Save&nbsp;86.0% | &#36;0.89/&#36;4.47 | Save&nbsp;77.8% | Very&nbsp;High | Real | Excellent |
 | ⭐&nbsp;**004** | **AIMaker**<br>[www.aimaker.cloud](<https://www.aimaker.cloud>) | &#36;0.32/&#36;1.59 | Save&nbsp;84.1% | &#36;0.62/&#36;3.12 | Save&nbsp;84.4% | Very&nbsp;High | Real | Excellent |
-| ⭐&nbsp;**005** | **API&nbsp;Token&nbsp;Route**<br>[www.apitokenroute.com](<https://www.apitokenroute.com>) | &#36;0.32/&#36;1.60 | Save&nbsp;84.0% | &#36;1.16/&#36;5.82 | Save&nbsp;70.9% | Very&nbsp;High | Real | Excellent |
+| ⭐&nbsp;**005** | **API&nbsp;Token&nbsp;Route**<br>[apitokenroute.com](<https://www.apitokenroute.com>) | &#36;0.32/&#36;1.60 | Save&nbsp;84.0% | &#36;1.16/&#36;5.82 | Save&nbsp;70.9% | Very&nbsp;High | Real | Excellent |
 | **006** | **airub**<br>[airub.ru](<https://airub.ru>) | &#36;0.33/&#36;1.63 | Save&nbsp;83.7% | &#36;2.34/&#36;11.72 | Save&nbsp;41.4% | Very&nbsp;High | Real | Excellent |
 | **007** | **APIONE**<br>[www.apione.ai/en](<https://www.apione.ai/en>) | &#36;0.40/&#36;2.00 | Save&nbsp;80.0% | &#36;0.80/&#36;4.00 | Save&nbsp;80.0% | Very&nbsp;High | Real | Excellent |
 | **008** | **BeatAPI**<br>[www.beatapi.io](<https://www.beatapi.io>) | &#36;0.50/&#36;2.50 | Save&nbsp;75.0% | &#36;1.40/&#36;7.00 | Save&nbsp;65.0% | Very&nbsp;High | Real | Excellent |
