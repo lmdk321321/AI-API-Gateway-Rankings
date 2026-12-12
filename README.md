@@ -25,14 +25,14 @@ Listings are free and ranks are unsponsored.
 <a id="tiers"></a>
 ## Tier Overview
 
-| Tier | Gate it must clear | API relays | Ranks | Jump |
-|:---:|:---|---:|:---:|:---:|
-| 🏆 **Best&nbsp;Value** | Real&nbsp;model&nbsp;check / Excellent&nbsp;feedback / Very&nbsp;High&nbsp;cache | 21 | 01–21 | [Jump](#tier1) |
-| 🥇 **Great&nbsp;Value** | Real&nbsp;model&nbsp;check / Excellent&nbsp;feedback / High&nbsp;cache | 5 | 22–26 | [Jump](#tier2) |
-| 🥈 **Solid** | Real&nbsp;model&nbsp;check / Good&nbsp;feedback / High&nbsp;cache | 16 | 27–42 | [Jump](#tier3) |
-| 🥉 **Check&nbsp;Pending** | Pending&nbsp;model&nbsp;check / Good&nbsp;feedback / High&nbsp;cache | 6 | 43–48 | [Jump](#tier4) |
-| ⚠️ **Watch&nbsp;List** | Pending&nbsp;model&nbsp;check / Good&nbsp;feedback / Average&nbsp;cache | 1 | 49 | [Jump](#tier5) |
-| 🚨 **Caution** | Pending&nbsp;model&nbsp;check / Mixed&nbsp;feedback / Average&nbsp;cache | 35 | 50–84 | [Jump](#tier6) |
+| Tier | Ranks | Relays |
+|:---|:---:|---:|
+| [🏆 Best Value](#tier1)<br>Real model check / Excellent feedback / Very High cache | 01–21 | 21 |
+| [🥇 Great Value](#tier2)<br>Real model check / Excellent feedback / High cache | 22–26 | 5 |
+| [🥈 Solid](#tier3)<br>Real model check / Good feedback / High cache | 27–42 | 16 |
+| [🥉 Check Pending](#tier4)<br>Pending model check / Good feedback / High cache | 43–48 | 6 |
+| [⚠️ Watch List](#tier5)<br>Pending model check / Good feedback / Average cache | 49 | 1 |
+| [🚨 Caution](#tier6)<br>Pending model check / Mixed feedback / Average cache | 50–84 | 35 |
 
 **Quick navigation:** [🏆 Best Value](#tier1) · [🥇 Great Value](#tier2) · [🥈 Solid](#tier3) · [🥉 Check Pending](#tier4) · [⚠️ Watch List](#tier5) · [🚨 Caution](#tier6)
 
@@ -40,37 +40,204 @@ Listings are free and ranks are unsponsored.
 
 ## 📋 All API Relays
 
-⭐ marks a **Top Pick**.
-
 <a id="tier1"></a>
 ### 🏆 Best Value · TOP 01–21
 
 <details open>
 <summary><b>Expand / collapse Best Value (21 API relays)</b> · ranks 01–21</summary>
 
-| Rank | API Relay Name | GPT&nbsp;6.2&nbsp;Sol<br>In/Out | vs.&nbsp;OpenAI<br>List&nbsp;Price | Opus&nbsp;5.5<br>In/Out | vs.&nbsp;Anthropic<br>List&nbsp;Price | Cache&nbsp;Hit | Model&nbsp;Check | Feedback |
-|:---:|:---|---:|---:|---:|---:|:---:|:---:|:---:|
-| **01**<br>⭐ | **API&nbsp;Station**<br>[api-station.com](<https://www.api-station.com>) | &#36;0.18/&#36;0.90 | Save&nbsp;91.0% | &#36;0.48/&#36;2.40 | Save&nbsp;88.0% | Very&nbsp;High | Real | Excellent |
-| **02**<br>⭐ | **Aiberm**<br>[www.aiberm.com](<https://www.aiberm.com>) | &#36;0.26/&#36;1.30 | Save&nbsp;87.0% | &#36;2.94/&#36;14.72 | Save&nbsp;26.5% | Very&nbsp;High | Real | Excellent |
-| **03**<br>⭐ | **UnoRouter**<br>[unorouter.com](<https://unorouter.com>) | &#36;0.28/&#36;1.40 | Save&nbsp;86.0% | &#36;0.89/&#36;4.47 | Save&nbsp;77.8% | Very&nbsp;High | Real | Excellent |
-| **04**<br>⭐ | **AIMaker**<br>[aimaker.cloud](<https://www.aimaker.cloud>) | &#36;0.32/&#36;1.59 | Save&nbsp;84.1% | &#36;0.62/&#36;3.12 | Save&nbsp;84.4% | Very&nbsp;High | Real | Excellent |
-| **05**<br>⭐ | **API&nbsp;Token&nbsp;Route**<br>[apitokenroute.com](<https://www.apitokenroute.com>) | &#36;0.32/&#36;1.60 | Save&nbsp;84.0% | &#36;1.16/&#36;5.82 | Save&nbsp;70.9% | Very&nbsp;High | Real | Excellent |
-| **06** | **airub**<br>[airub.ru](<https://airub.ru>) | &#36;0.33/&#36;1.63 | Save&nbsp;83.7% | &#36;2.34/&#36;11.72 | Save&nbsp;41.4% | Very&nbsp;High | Real | Excellent |
-| **07** | **APIONE**<br>[www.apione.ai/en](<https://www.apione.ai/en>) | &#36;0.40/&#36;2.00 | Save&nbsp;80.0% | &#36;0.80/&#36;4.00 | Save&nbsp;80.0% | Very&nbsp;High | Real | Excellent |
-| **08** | **BeatAPI**<br>[www.beatapi.io](<https://www.beatapi.io>) | &#36;0.50/&#36;2.50 | Save&nbsp;75.0% | &#36;1.40/&#36;7.00 | Save&nbsp;65.0% | Very&nbsp;High | Real | Excellent |
-| **09** | **AIGROW**<br>[www.aigrow.gg/ai-api](<https://www.aigrow.gg/ai-api/>) | &#36;0.50/&#36;2.50 | Save&nbsp;75.0% | &#36;1.60/&#36;8.00 | Save&nbsp;60.0% | Very&nbsp;High | Real | Excellent |
-| **10** | **API429**<br>[www.api429.com/en](<https://www.api429.com/en>) | &#36;0.60/&#36;3.00 | Save&nbsp;70.0% | &#36;1.20/&#36;6.00 | Save&nbsp;70.0% | Very&nbsp;High | Real | Excellent |
-| **11** | **Kie&nbsp;AI**<br>[www.kie.ai](<https://www.kie.ai>) | &#36;0.60/&#36;3.00 | Save&nbsp;70.0% | &#36;1.60/&#36;8.00 | Save&nbsp;60.0% | Very&nbsp;High | Real | Excellent |
-| **12** | **AELDER**<br>[www.aelder.dev](<https://www.aelder.dev>) | &#36;0.70/&#36;3.50 | Save&nbsp;65.0% | &#36;1.20/&#36;6.00 | Save&nbsp;70.0% | Very&nbsp;High | Real | Excellent |
-| **13** | **APIMODELS**<br>[apimodels.app](<https://www.apimodels.app>) | &#36;1.00/&#36;5.00 | Save&nbsp;50.0% | &#36;2.40/&#36;12.00 | Save&nbsp;40.0% | Very&nbsp;High | Real | Excellent |
-| **14** | **CometAPI**<br>[cometapi.com](<https://www.cometapi.com>) | &#36;1.60/&#36;8.00 | Save&nbsp;20.0% | &#36;3.20/&#36;16.00 | Save&nbsp;20.0% | Very&nbsp;High | Real | Excellent |
-| **15** | **PoYo&nbsp;API**<br>[www.poyo.ai](<https://www.poyo.ai>) | &#36;1.60/&#36;8.00 | Save&nbsp;20.0% | &#36;3.20/&#36;16.00 | Save&nbsp;20.0% | Very&nbsp;High | Real | Excellent |
-| **16** | **APIMart**<br>[www.apimart.ai](<https://www.apimart.ai>) | &#36;1.60/&#36;8.00 | Save&nbsp;20.0% | &#36;3.80/&#36;19.00 | Save&nbsp;5.0% | Very&nbsp;High | Real | Excellent |
-| **17** | **AltRouter**<br>[altrouter.ai](<https://www.altrouter.ai>) | &#36;1.70/&#36;8.50 | Save&nbsp;15.0% | &#36;3.40/&#36;17.00 | Save&nbsp;15.0% | Very&nbsp;High | Real | Excellent |
-| **18** | **Ofox**<br>[www.ofox.ai](<https://www.ofox.ai>) | &#36;1.70/&#36;8.50 | Save&nbsp;15.0% | &#36;4.00/&#36;20.00 | At&nbsp;list | Very&nbsp;High | Real | Excellent |
-| **19** | **EvoLink**<br>[www.evolink.ai](<https://www.evolink.ai>) | &#36;1.76/&#36;8.80 | Save&nbsp;12.0% | &#36;3.80/&#36;19.00 | Save&nbsp;5.0% | Very&nbsp;High | Real | Excellent |
-| **20** | **API&nbsp;Hop**<br>[www.apihop.ai/en](<https://www.apihop.ai/en>) | &#36;2.00/&#36;10.00 | At&nbsp;list | &#36;2.20/&#36;11.00 | Save&nbsp;45.0% | Very&nbsp;High | Real | Excellent |
-| **21** | **302.AI**<br>[www.302.ai](<https://www.302.ai>) | &#36;2.00/&#36;10.00 | At&nbsp;list | &#36;3.40/&#36;17.00 | Save&nbsp;15.0% | Very&nbsp;High | Real | Excellent |
+<table class="relay-table">
+<thead><tr><th scope="col" align="left">Model</th><th scope="col" align="right">In / Out</th><th scope="col" align="right">vs. Official</th></tr></thead>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>01 · API Station</strong><br>
+<a href="https://www.api-station.com">api-station.com</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>Very High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.18 / $0.90</td><td align="right">Save 91.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$0.48 / $2.40</td><td align="right">Save 88.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>02 · Aiberm</strong><br>
+<a href="https://www.aiberm.com">www.aiberm.com</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>Very High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.26 / $1.30</td><td align="right">Save 87.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.94 / $14.72</td><td align="right">Save 26.5%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>03 · UnoRouter</strong><br>
+<a href="https://unorouter.com">unorouter.com</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>Very High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.28 / $1.40</td><td align="right">Save 86.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$0.89 / $4.47</td><td align="right">Save 77.8%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>04 · AIMaker</strong><br>
+<a href="https://www.aimaker.cloud">aimaker.cloud</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>Very High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.32 / $1.59</td><td align="right">Save 84.1%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$0.62 / $3.12</td><td align="right">Save 84.4%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>05 · API Token Route</strong><br>
+<a href="https://www.apitokenroute.com">apitokenroute.com</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>Very High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.32 / $1.60</td><td align="right">Save 84.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$1.16 / $5.82</td><td align="right">Save 70.9%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>06 · airub</strong><br>
+<a href="https://airub.ru">airub.ru</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>Very High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.33 / $1.63</td><td align="right">Save 83.7%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.34 / $11.72</td><td align="right">Save 41.4%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>07 · APIONE</strong><br>
+<a href="https://www.apione.ai/en">www.apione.ai/en</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>Very High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.40 / $2.00</td><td align="right">Save 80.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$0.80 / $4.00</td><td align="right">Save 80.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>08 · BeatAPI</strong><br>
+<a href="https://www.beatapi.io">www.beatapi.io</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>Very High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.50 / $2.50</td><td align="right">Save 75.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$1.40 / $7.00</td><td align="right">Save 65.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>09 · AIGROW</strong><br>
+<a href="https://www.aigrow.gg/ai-api/">www.aigrow.gg/ai-api</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>Very High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.50 / $2.50</td><td align="right">Save 75.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$1.60 / $8.00</td><td align="right">Save 60.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>10 · API429</strong><br>
+<a href="https://www.api429.com/en">www.api429.com/en</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>Very High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.60 / $3.00</td><td align="right">Save 70.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$1.20 / $6.00</td><td align="right">Save 70.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>11 · Kie AI</strong><br>
+<a href="https://www.kie.ai">www.kie.ai</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>Very High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.60 / $3.00</td><td align="right">Save 70.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$1.60 / $8.00</td><td align="right">Save 60.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>12 · AELDER</strong><br>
+<a href="https://www.aelder.dev">www.aelder.dev</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>Very High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.70 / $3.50</td><td align="right">Save 65.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$1.20 / $6.00</td><td align="right">Save 70.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>13 · APIMODELS</strong><br>
+<a href="https://www.apimodels.app">apimodels.app</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>Very High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.00 / $5.00</td><td align="right">Save 50.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.40 / $12.00</td><td align="right">Save 40.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>14 · CometAPI</strong><br>
+<a href="https://www.cometapi.com">cometapi.com</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>Very High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.60 / $8.00</td><td align="right">Save 20.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$3.20 / $16.00</td><td align="right">Save 20.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>15 · PoYo API</strong><br>
+<a href="https://www.poyo.ai">www.poyo.ai</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>Very High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.60 / $8.00</td><td align="right">Save 20.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$3.20 / $16.00</td><td align="right">Save 20.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>16 · APIMart</strong><br>
+<a href="https://www.apimart.ai">www.apimart.ai</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>Very High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.60 / $8.00</td><td align="right">Save 20.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$3.80 / $19.00</td><td align="right">Save 5.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>17 · AltRouter</strong><br>
+<a href="https://www.altrouter.ai">altrouter.ai</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>Very High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.70 / $8.50</td><td align="right">Save 15.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$3.40 / $17.00</td><td align="right">Save 15.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>18 · Ofox</strong><br>
+<a href="https://www.ofox.ai">www.ofox.ai</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>Very High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.70 / $8.50</td><td align="right">Save 15.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$4.00 / $20.00</td><td align="right">At list</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>19 · EvoLink</strong><br>
+<a href="https://www.evolink.ai">www.evolink.ai</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>Very High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.76 / $8.80</td><td align="right">Save 12.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$3.80 / $19.00</td><td align="right">Save 5.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>20 · API Hop</strong><br>
+<a href="https://www.apihop.ai/en">www.apihop.ai/en</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>Very High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$2.00 / $10.00</td><td align="right">At list</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.20 / $11.00</td><td align="right">Save 45.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>21 · 302.AI</strong><br>
+<a href="https://www.302.ai">www.302.ai</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>Very High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$2.00 / $10.00</td><td align="right">At list</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$3.40 / $17.00</td><td align="right">Save 15.0%</td></tr>
+</tbody>
+</table>
 
 </details>
 
@@ -80,13 +247,54 @@ Listings are free and ranks are unsponsored.
 <details open>
 <summary><b>Expand / collapse Great Value (5 API relays)</b> · ranks 22–26</summary>
 
-| Rank | API Relay Name | GPT&nbsp;6.2&nbsp;Sol<br>In/Out | vs.&nbsp;OpenAI<br>List&nbsp;Price | Opus&nbsp;5.5<br>In/Out | vs.&nbsp;Anthropic<br>List&nbsp;Price | Cache&nbsp;Hit | Model&nbsp;Check | Feedback |
-|:---:|:---|---:|---:|---:|---:|:---:|:---:|:---:|
-| **22** | **ArgoLink**<br>[www.argolink.io](<https://www.argolink.io>) | &#36;0.50/&#36;2.50 | Save&nbsp;75.0% | &#36;1.40/&#36;7.00 | Save&nbsp;65.0% | High | Real | Excellent |
-| **23** | **AutoRouter**<br>[autorouter.top](<https://www.autorouter.top>) | &#36;0.50/&#36;2.50 | Save&nbsp;75.0% | &#36;1.40/&#36;7.01 | Save&nbsp;65.0% | High | Real | Excellent |
-| **24** | **AtmoRouter**<br>[atmorouter.dev](<https://www.atmorouter.dev>) | &#36;0.95/&#36;4.75 | Save&nbsp;52.5% | &#36;1.00/&#36;5.00 | Save&nbsp;75.0% | High | Real | Excellent |
-| **25** | **APIPool**<br>[apipool.dev](<https://apipool.dev>) | &#36;1.60/&#36;8.00 | Save&nbsp;20.0% | &#36;3.20/&#36;16.00 | Save&nbsp;20.0% | High | Real | Excellent |
-| **26** | **APISea**<br>[www.apisea.ai/ru](<https://www.apisea.ai/ru>) | &#36;1.76/&#36;8.80 | Save&nbsp;12.0% | &#36;4.18/&#36;20.90 | Above&nbsp;4.5% | High | Real | Excellent |
+<table class="relay-table">
+<thead><tr><th scope="col" align="left">Model</th><th scope="col" align="right">In / Out</th><th scope="col" align="right">vs. Official</th></tr></thead>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>22 · ArgoLink</strong><br>
+<a href="https://www.argolink.io">www.argolink.io</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.50 / $2.50</td><td align="right">Save 75.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$1.40 / $7.00</td><td align="right">Save 65.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>23 · AutoRouter</strong><br>
+<a href="https://www.autorouter.top">autorouter.top</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.50 / $2.50</td><td align="right">Save 75.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$1.40 / $7.01</td><td align="right">Save 65.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>24 · AtmoRouter</strong><br>
+<a href="https://www.atmorouter.dev">atmorouter.dev</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.95 / $4.75</td><td align="right">Save 52.5%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$1.00 / $5.00</td><td align="right">Save 75.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>25 · APIPool</strong><br>
+<a href="https://apipool.dev">apipool.dev</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.60 / $8.00</td><td align="right">Save 20.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$3.20 / $16.00</td><td align="right">Save 20.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>26 · APISea</strong><br>
+<a href="https://www.apisea.ai/ru">www.apisea.ai/ru</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Excellent</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.76 / $8.80</td><td align="right">Save 12.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$4.18 / $20.90</td><td align="right">Above 4.5%</td></tr>
+</tbody>
+</table>
 
 </details>
 
@@ -96,24 +304,153 @@ Listings are free and ranks are unsponsored.
 <details open>
 <summary><b>Expand / collapse Solid (16 API relays)</b> · ranks 27–42</summary>
 
-| Rank | API Relay Name | GPT&nbsp;6.2&nbsp;Sol<br>In/Out | vs.&nbsp;OpenAI<br>List&nbsp;Price | Opus&nbsp;5.5<br>In/Out | vs.&nbsp;Anthropic<br>List&nbsp;Price | Cache&nbsp;Hit | Model&nbsp;Check | Feedback |
-|:---:|:---|---:|---:|---:|---:|:---:|:---:|:---:|
-| **27** | **Claudexia**<br>[claudexia.tech](<https://www.claudexia.tech>) | &#36;0.28/&#36;1.44 | Save&nbsp;86.0% | &#36;0.80/&#36;4.00 | Save&nbsp;80.0% | High | Real | Good |
-| **28** | **Codexy**<br>[codexy.me](<https://codexy.me/>) | &#36;0.30/&#36;1.50 | Save&nbsp;85.0% | &#36;1.00/&#36;5.00 | Save&nbsp;75.0% | High | Real | Good |
-| **29** | **GetAPI**<br>[getapi.trade](<https://www.getapi.trade>) | &#36;0.30/&#36;1.80 | Save&nbsp;85.0% | &#36;2.00/&#36;10.00 | Save&nbsp;50.0% | High | Real | Good |
-| **30** | **CheapAI**<br>[www.cheapai.io](<https://www.cheapai.io>) | &#36;0.34/&#36;1.70 | Save&nbsp;83.0% | &#36;0.72/&#36;3.60 | Save&nbsp;82.0% | High | Real | Good |
-| **31** | **go2llm**<br>[www.go2llm.tech](<https://www.go2llm.tech>) | &#36;0.34/&#36;1.70 | Save&nbsp;83.0% | &#36;2.57/&#36;12.85 | Save&nbsp;35.8% | High | Real | Good |
-| **32** | **CoreByte**<br>[corebytecnologia.com](<https://www.corebytecnologia.com>) | &#36;0.88/&#36;1.76 | Save&nbsp;82.4% | &#36;3.17/&#36;14.95 | Save&nbsp;25.2% | High | Real | Good |
-| **33** | **CCode**<br>[www.ccode.si](<https://www.ccode.si>) | &#36;0.40/&#36;2.00 | Save&nbsp;80.0% | &#36;2.00/&#36;10.00 | Save&nbsp;50.0% | High | Real | Good |
-| **34** | **ClipRelay&nbsp;AI**<br>[cliprelayai.com](<https://www.cliprelayai.com>) | &#36;0.50/&#36;2.50 | Save&nbsp;75.0% | &#36;1.40/&#36;7.00 | Save&nbsp;65.0% | High | Real | Good |
-| **35** | **CheapGPT**<br>[www.cheapgpt.ru](<https://www.cheapgpt.ru>) | &#36;0.67/&#36;3.33 | Save&nbsp;66.7% | &#36;2.40/&#36;12.00 | Save&nbsp;40.0% | High | Real | Good |
-| **36** | **Bourse**<br>[www.bourse.run](<https://www.bourse.run>) | &#36;1.00/&#36;5.00 | Save&nbsp;50.0% | &#36;2.00/&#36;10.00 | Save&nbsp;50.0% | High | Real | Good |
-| **37** | **BotHub**<br>[www.bothub.chat/en](<https://www.bothub.chat/en>) | &#36;1.31/&#36;6.55 | Save&nbsp;34.5% | &#36;3.21/&#36;16.03 | Save&nbsp;19.9% | High | Real | Good |
-| **38** | **BetterToken**<br>[bettertoken.ai/en](<https://www.bettertoken.ai/en/>) | &#36;1.36/&#36;6.80 | Save&nbsp;32.0% | &#36;2.72/&#36;13.60 | Save&nbsp;32.0% | High | Real | Good |
-| **39** | **HaryAI**<br>[www.haryai.com/en](<https://www.haryai.com/en>) | &#36;1.40/&#36;7.00 | Save&nbsp;30.0% | &#36;3.20/&#36;16.00 | Save&nbsp;20.0% | High | Real | Good |
-| **40** | **CheapInference.dev**<br>[cheapinference.dev](<https://www.cheapinference.dev>) | &#36;1.60/&#36;8.00 | Save&nbsp;20.0% | &#36;3.20/&#36;16.00 | Save&nbsp;20.0% | High | Real | Good |
-| **41** | **GPTProto**<br>[gptproto.com](<https://www.gptproto.com>) | &#36;1.60/&#36;8.00 | Save&nbsp;20.0% | &#36;3.60/&#36;18.00 | Save&nbsp;10.0% | High | Real | Good |
-| **42** | **BazaarLink**<br>[bazaarlink.ai](<https://www.bazaarlink.ai>) | &#36;1.80/&#36;9.00 | Save&nbsp;10.0% | &#36;4.00/&#36;20.00 | At&nbsp;list | High | Real | Good |
+<table class="relay-table">
+<thead><tr><th scope="col" align="left">Model</th><th scope="col" align="right">In / Out</th><th scope="col" align="right">vs. Official</th></tr></thead>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>27 · Claudexia</strong><br>
+<a href="https://www.claudexia.tech">claudexia.tech</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Good</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.28 / $1.44</td><td align="right">Save 86.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$0.80 / $4.00</td><td align="right">Save 80.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>28 · Codexy</strong><br>
+<a href="https://codexy.me/">codexy.me</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Good</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.30 / $1.50</td><td align="right">Save 85.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$1.00 / $5.00</td><td align="right">Save 75.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>29 · GetAPI</strong><br>
+<a href="https://www.getapi.trade">getapi.trade</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Good</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.30 / $1.80</td><td align="right">Save 85.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.00 / $10.00</td><td align="right">Save 50.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>30 · CheapAI</strong><br>
+<a href="https://www.cheapai.io">www.cheapai.io</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Good</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.34 / $1.70</td><td align="right">Save 83.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$0.72 / $3.60</td><td align="right">Save 82.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>31 · go2llm</strong><br>
+<a href="https://www.go2llm.tech">www.go2llm.tech</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Good</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.34 / $1.70</td><td align="right">Save 83.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.57 / $12.85</td><td align="right">Save 35.8%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>32 · CoreByte</strong><br>
+<a href="https://www.corebytecnologia.com">corebytecnologia.com</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Good</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.88 / $1.76</td><td align="right">Save 82.4%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$3.17 / $14.95</td><td align="right">Save 25.2%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>33 · CCode</strong><br>
+<a href="https://www.ccode.si">www.ccode.si</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Good</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.40 / $2.00</td><td align="right">Save 80.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.00 / $10.00</td><td align="right">Save 50.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>34 · ClipRelay AI</strong><br>
+<a href="https://www.cliprelayai.com">cliprelayai.com</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Good</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.50 / $2.50</td><td align="right">Save 75.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$1.40 / $7.00</td><td align="right">Save 65.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>35 · CheapGPT</strong><br>
+<a href="https://www.cheapgpt.ru">www.cheapgpt.ru</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Good</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.67 / $3.33</td><td align="right">Save 66.7%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.40 / $12.00</td><td align="right">Save 40.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>36 · Bourse</strong><br>
+<a href="https://www.bourse.run">www.bourse.run</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Good</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.00 / $5.00</td><td align="right">Save 50.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.00 / $10.00</td><td align="right">Save 50.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>37 · BotHub</strong><br>
+<a href="https://www.bothub.chat/en">www.bothub.chat/en</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Good</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.31 / $6.55</td><td align="right">Save 34.5%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$3.21 / $16.03</td><td align="right">Save 19.9%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>38 · BetterToken</strong><br>
+<a href="https://www.bettertoken.ai/en/">bettertoken.ai/en</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Good</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.36 / $6.80</td><td align="right">Save 32.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.72 / $13.60</td><td align="right">Save 32.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>39 · HaryAI</strong><br>
+<a href="https://www.haryai.com/en">www.haryai.com/en</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Good</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.40 / $7.00</td><td align="right">Save 30.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$3.20 / $16.00</td><td align="right">Save 20.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>40 · CheapInference.dev</strong><br>
+<a href="https://www.cheapinference.dev">cheapinference.dev</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Good</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.60 / $8.00</td><td align="right">Save 20.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$3.20 / $16.00</td><td align="right">Save 20.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>41 · GPTProto</strong><br>
+<a href="https://www.gptproto.com">gptproto.com</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Good</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.60 / $8.00</td><td align="right">Save 20.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$3.60 / $18.00</td><td align="right">Save 10.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>42 · BazaarLink</strong><br>
+<a href="https://www.bazaarlink.ai">bazaarlink.ai</a><br>
+<span class="relay-ratings">Model <strong>Real</strong> · Feedback <strong>Good</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.80 / $9.00</td><td align="right">Save 10.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$4.00 / $20.00</td><td align="right">At list</td></tr>
+</tbody>
+</table>
 
 </details>
 
@@ -123,14 +460,63 @@ Listings are free and ranks are unsponsored.
 <details open>
 <summary><b>Expand / collapse Check Pending (6 API relays)</b> · ranks 43–48</summary>
 
-| Rank | API Relay Name | GPT&nbsp;6.2&nbsp;Sol<br>In/Out | vs.&nbsp;OpenAI<br>List&nbsp;Price | Opus&nbsp;5.5<br>In/Out | vs.&nbsp;Anthropic<br>List&nbsp;Price | Cache&nbsp;Hit | Model&nbsp;Check | Feedback |
-|:---:|:---|---:|---:|---:|---:|:---:|:---:|:---:|
-| **43** | **Infer&nbsp;by&nbsp;Flow7**<br>[infer.flow7.org](<https://infer.flow7.org>) | &#36;0.31/&#36;1.15 | Save&nbsp;88.5% | &#36;2.55/&#36;12.72 | Save&nbsp;36.4% | High | Pending | Good |
-| **44** | **KeyVia**<br>[www.keyvia.cc/en](<https://www.keyvia.cc/en>) | &#36;0.30/&#36;1.50 | Save&nbsp;85.0% | &#36;0.80/&#36;4.00 | Save&nbsp;80.0% | High | Pending | Good |
-| **45** | **HiAPI**<br>[www.hiapi.ai/en](<https://www.hiapi.ai/en>) | &#36;0.50/&#36;2.50 | Save&nbsp;75.0% | &#36;2.04/&#36;10.18 | Save&nbsp;49.1% | High | Pending | Good |
-| **46** | **Kredit.ai.id**<br>[kredit.ai.id](<https://www.kredit.ai.id>) | &#36;0.54/&#36;2.69 | Save&nbsp;73.1% | &#36;1.08/&#36;5.38 | Save&nbsp;73.1% | High | Pending | Good |
-| **47** | **KovAPI**<br>[kovapi.com](<https://kovapi.com>) | &#36;0.60/&#36;3.00 | Save&nbsp;70.0% | &#36;2.50/&#36;12.50 | Save&nbsp;37.5% | High | Pending | Good |
-| **48** | **Kumo&nbsp;Router**<br>[kumorouter.com/en](<https://kumorouter.com/en>) | &#36;1.10/&#36;5.50 | Save&nbsp;45.0% | &#36;2.20/&#36;11.00 | Save&nbsp;45.0% | High | Pending | Good |
+<table class="relay-table">
+<thead><tr><th scope="col" align="left">Model</th><th scope="col" align="right">In / Out</th><th scope="col" align="right">vs. Official</th></tr></thead>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>43 · Infer by Flow7</strong><br>
+<a href="https://infer.flow7.org">infer.flow7.org</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Good</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.31 / $1.15</td><td align="right">Save 88.5%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.55 / $12.72</td><td align="right">Save 36.4%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>44 · KeyVia</strong><br>
+<a href="https://www.keyvia.cc/en">www.keyvia.cc/en</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Good</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.30 / $1.50</td><td align="right">Save 85.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$0.80 / $4.00</td><td align="right">Save 80.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>45 · HiAPI</strong><br>
+<a href="https://www.hiapi.ai/en">www.hiapi.ai/en</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Good</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.50 / $2.50</td><td align="right">Save 75.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.04 / $10.18</td><td align="right">Save 49.1%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>46 · Kredit.ai.id</strong><br>
+<a href="https://www.kredit.ai.id">kredit.ai.id</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Good</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.54 / $2.69</td><td align="right">Save 73.1%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$1.08 / $5.38</td><td align="right">Save 73.1%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>47 · KovAPI</strong><br>
+<a href="https://kovapi.com">kovapi.com</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Good</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.60 / $3.00</td><td align="right">Save 70.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.50 / $12.50</td><td align="right">Save 37.5%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>48 · Kumo Router</strong><br>
+<a href="https://kumorouter.com/en">kumorouter.com/en</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Good</strong> · Cache <strong>High</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.10 / $5.50</td><td align="right">Save 45.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.20 / $11.00</td><td align="right">Save 45.0%</td></tr>
+</tbody>
+</table>
 
 </details>
 
@@ -140,9 +526,18 @@ Listings are free and ranks are unsponsored.
 <details open>
 <summary><b>Expand / collapse Watch List (1 API relay)</b> · rank 49</summary>
 
-| Rank | API Relay Name | GPT&nbsp;6.2&nbsp;Sol<br>In/Out | vs.&nbsp;OpenAI<br>List&nbsp;Price | Opus&nbsp;5.5<br>In/Out | vs.&nbsp;Anthropic<br>List&nbsp;Price | Cache&nbsp;Hit | Model&nbsp;Check | Feedback |
-|:---:|:---|---:|---:|---:|---:|:---:|:---:|:---:|
-| **49** | **Kunavo**<br>[www.kunavo.com](<https://www.kunavo.com>) | &#36;0.80/&#36;4.00 | Save&nbsp;60.0% | &#36;2.80/&#36;14.00 | Save&nbsp;30.0% | Average | Pending | Good |
+<table class="relay-table">
+<thead><tr><th scope="col" align="left">Model</th><th scope="col" align="right">In / Out</th><th scope="col" align="right">vs. Official</th></tr></thead>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>49 · Kunavo</strong><br>
+<a href="https://www.kunavo.com">www.kunavo.com</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Good</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.80 / $4.00</td><td align="right">Save 60.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.80 / $14.00</td><td align="right">Save 30.0%</td></tr>
+</tbody>
+</table>
 
 </details>
 
@@ -152,43 +547,324 @@ Listings are free and ranks are unsponsored.
 <details open>
 <summary><b>Expand / collapse Caution (35 API relays)</b> · ranks 50–84</summary>
 
-| Rank | API Relay Name | GPT&nbsp;6.2&nbsp;Sol<br>In/Out | vs.&nbsp;OpenAI<br>List&nbsp;Price | Opus&nbsp;5.5<br>In/Out | vs.&nbsp;Anthropic<br>List&nbsp;Price | Cache&nbsp;Hit | Model&nbsp;Check | Feedback |
-|:---:|:---|---:|---:|---:|---:|:---:|:---:|:---:|
-| **50** | **SU8&nbsp;Codes**<br>[www.su8.codes](<https://www.su8.codes>) | &#36;0.24/&#36;1.19 | Save&nbsp;88.1% | &#36;0.89/&#36;4.46 | Save&nbsp;77.7% | Average | Pending | Mixed |
-| **51** | **MidRelay**<br>[midrelay.com/en](<https://www.midrelay.com/en>) | &#36;0.25/&#36;1.24 | Save&nbsp;87.6% | &#36;1.24/&#36;6.15 | Save&nbsp;69.3% | Average | Pending | Mixed |
-| **52** | **WISA**<br>[askwisa.com](<https://askwisa.com>) | &#36;0.26/&#36;1.30 | Save&nbsp;87.0% | &#36;1.24/&#36;6.18 | Save&nbsp;69.1% | Average | Pending | Mixed |
-| **53** | **Relay**<br>[relay-llm.ru](<https://www.relay-llm.ru>) | &#36;0.28/&#36;1.44 | Save&nbsp;86.0% | &#36;0.80/&#36;4.00 | Save&nbsp;80.0% | Average | Pending | Mixed |
-| **54** | **Void&nbsp;API**<br>[void-api.tech](<https://void-api.tech>) | &#36;0.32/&#36;1.62 | Save&nbsp;83.8% | &#36;1.50/&#36;6.00 | Save&nbsp;70.0% | Average | Pending | Mixed |
-| **55** | **LanoX**<br>[lanox.ai](<https://lanox.ai>) | &#36;0.33/&#36;1.67 | Save&nbsp;83.3% | &#36;1.56/&#36;7.80 | Save&nbsp;61.0% | Average | Pending | Mixed |
-| **56** | **TKBK**<br>[tkbk.online/en](<https://tkbk.online/en>) | &#36;0.37/&#36;1.83 | Save&nbsp;81.7% | &#36;0.56/&#36;2.80 | Save&nbsp;86.0% | Average | Pending | Mixed |
-| **57** | **OpenCheap**<br>[opencheap.si](<https://www.opencheap.si>) | &#36;0.40/&#36;1.98 | Save&nbsp;80.2% | &#36;2.40/&#36;12.00 | Save&nbsp;40.0% | Average | Pending | Mixed |
-| **58** | **PhotonMark&nbsp;Codex**<br>[codex.photonmark.com](<https://codex.photonmark.com>) | &#36;0.40/&#36;2.00 | Save&nbsp;80.0% | &#36;0.72/&#36;3.60 | Save&nbsp;82.0% | Average | Pending | Mixed |
-| **59** | **MYUSAPI**<br>[myusapi.com/en](<https://myusapi.com/en>) | &#36;0.40/&#36;2.00 | Save&nbsp;80.0% | &#36;1.00/&#36;5.00 | Save&nbsp;75.0% | Average | Pending | Mixed |
-| **60** | **ToAPIs**<br>[toapis.com](<https://toapis.com>) | &#36;0.40/&#36;2.00 | Save&nbsp;80.0% | &#36;1.20/&#36;6.00 | Save&nbsp;70.0% | Average | Pending | Mixed |
-| **61** | **OpenLux**<br>[www.openlux.ai](<https://www.openlux.ai>) | &#36;0.44/&#36;2.20 | Save&nbsp;78.0% | &#36;0.71/&#36;3.53 | Save&nbsp;82.4% | Average | Pending | Mixed |
-| **62** | **Zurelay**<br>[www.zurelay.com](<https://www.zurelay.com>) | &#36;0.50/&#36;2.50 | Save&nbsp;75.0% | &#36;1.40/&#36;7.00 | Save&nbsp;65.0% | Average | Pending | Mixed |
-| **63** | **Relayer**<br>[www.relayer.id](<https://www.relayer.id>) | &#36;0.59/&#36;2.93 | Save&nbsp;70.7% | &#36;3.00/&#36;15.01 | Save&nbsp;25.0% | Average | Pending | Mixed |
-| **64** | **TokenLab**<br>[www.tokenlab.sh](<https://www.tokenlab.sh>) | &#36;0.60/&#36;3.00 | Save&nbsp;70.0% | &#36;1.20/&#36;6.00 | Save&nbsp;70.0% | Average | Pending | Mixed |
-| **65** | **SmartAIPack**<br>[smartaipack.ru](<https://smartaipack.ru>) | &#36;0.64/&#36;3.21 | Save&nbsp;67.9% | &#36;6.32/&#36;31.71 | Above&nbsp;58.0% | Average | Pending | Mixed |
-| **66** | **Qubax**<br>[www.qubax.ai](<https://www.qubax.ai>) | &#36;0.81/&#36;4.05 | Save&nbsp;59.5% | &#36;2.28/&#36;11.40 | Save&nbsp;43.0% | Average | Pending | Mixed |
-| **67** | **SayGM**<br>[www.saygm.com](<https://www.saygm.com>) | &#36;0.82/&#36;4.12 | Save&nbsp;59.0% | &#36;2.06/&#36;10.30 | Save&nbsp;48.5% | Average | Pending | Mixed |
-| **68** | **NagaAI**<br>[www.naga.ac](<https://www.naga.ac>) | &#36;1.00/&#36;5.00 | Save&nbsp;50.0% | &#36;2.00/&#36;10.00 | Save&nbsp;50.0% | Average | Pending | Mixed |
-| **69** | **Tokenless**<br>[tokenless.store](<https://www.tokenless.store>) | &#36;1.00/&#36;5.00 | Save&nbsp;50.0% | &#36;2.00/&#36;10.00 | Save&nbsp;50.0% | Average | Pending | Mixed |
-| **70** | **Sozdai&nbsp;AI**<br>[sozdai.ai](<https://sozdai.ai>) | &#36;1.00/&#36;5.00 | Save&nbsp;50.0% | &#36;3.60/&#36;18.00 | Save&nbsp;10.0% | Average | Pending | Mixed |
-| **71** | **OdiRouter**<br>[odirouter.ai](<https://odirouter.ai>) | &#36;1.20/&#36;6.00 | Save&nbsp;40.0% | &#36;2.40/&#36;12.00 | Save&nbsp;40.0% | Average | Pending | Mixed |
-| **72** | **ModelGate**<br>[modelgate.ru](<https://modelgate.ru>) | &#36;1.21/&#36;6.04 | Save&nbsp;39.6% | &#36;5.32/&#36;26.58 | Above&nbsp;32.9% | Average | Pending | Mixed |
-| **73** | **Try&nbsp;AI&nbsp;API**<br>[tryaiapi.com/en](<https://www.tryaiapi.com/en/>) | &#36;1.30/&#36;6.50 | Save&nbsp;35.0% | &#36;2.80/&#36;14.00 | Save&nbsp;30.0% | Average | Pending | Mixed |
-| **74** | **OpenCrow**<br>[opencrow.ai/en](<https://opencrow.ai/en>) | &#36;1.36/&#36;6.80 | Save&nbsp;32.0% | &#36;3.40/&#36;17.00 | Save&nbsp;15.0% | Average | Pending | Mixed |
-| **75** | **Vikey**<br>[www.vikey.ai](<https://www.vikey.ai>) | &#36;1.37/&#36;6.85 | Save&nbsp;31.5% | &#36;1.96/&#36;7.83 | Save&nbsp;60.8% | Average | Pending | Mixed |
-| **76** | **OnePort&nbsp;AI**<br>[www.oneport.kr](<https://www.oneport.kr>) | &#36;1.39/&#36;6.97 | Save&nbsp;30.3% | &#36;2.79/&#36;13.94 | Save&nbsp;30.3% | Average | Pending | Mixed |
-| **77** | **NeuroAPI**<br>[neuroapi.host](<https://neuroapi.host>) | &#36;1.45/&#36;7.27 | Save&nbsp;27.5% | &#36;2.91/&#36;14.55 | Save&nbsp;27.3% | Average | Pending | Mixed |
-| **78** | **NeuroZal**<br>[neurozal.ru](<https://neurozal.ru>) | &#36;1.50/&#36;7.50 | Save&nbsp;25.1% | &#36;2.20/&#36;11.01 | Save&nbsp;45.0% | Average | Pending | Mixed |
-| **79** | **reAPI**<br>[www.reapi.ai](<https://www.reapi.ai>) | &#36;1.50/&#36;7.50 | Save&nbsp;25.0% | &#36;2.80/&#36;14.00 | Save&nbsp;30.0% | Average | Pending | Mixed |
-| **80** | **Straitly**<br>[www.straitly.ai](<https://www.straitly.ai>) | &#36;1.60/&#36;8.00 | Save&nbsp;20.0% | &#36;3.20/&#36;16.00 | Save&nbsp;20.0% | Average | Pending | Mixed |
-| **81** | **TTAPI**<br>[www.ttapi.io](<https://www.ttapi.io>) | &#36;1.60/&#36;8.00 | Save&nbsp;20.0% | &#36;4.00/&#36;20.00 | At&nbsp;list | Average | Pending | Mixed |
-| **82** | **Router&nbsp;One**<br>[www.router.one](<https://www.router.one>) | &#36;1.70/&#36;8.50 | Save&nbsp;15.0% | &#36;2.40/&#36;12.00 | Save&nbsp;40.0% | Average | Pending | Mixed |
-| **83** | **TokenMix**<br>[www.tokenmix.ai](<https://www.tokenmix.ai>) | &#36;1.90/&#36;9.50 | Save&nbsp;5.0% | &#36;3.92/&#36;19.60 | Save&nbsp;2.0% | Average | Pending | Mixed |
-| **84** | **QuickSilver&nbsp;Pro**<br>[quicksilverpro.io](<https://www.quicksilverpro.io>) | &#36;2.00/&#36;10.00 | At&nbsp;list | &#36;1.00/&#36;5.00 | Save&nbsp;75.0% | Average | Pending | Mixed |
+<table class="relay-table">
+<thead><tr><th scope="col" align="left">Model</th><th scope="col" align="right">In / Out</th><th scope="col" align="right">vs. Official</th></tr></thead>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>50 · SU8 Codes</strong><br>
+<a href="https://www.su8.codes">www.su8.codes</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.24 / $1.19</td><td align="right">Save 88.1%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$0.89 / $4.46</td><td align="right">Save 77.7%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>51 · MidRelay</strong><br>
+<a href="https://www.midrelay.com/en">midrelay.com/en</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.25 / $1.24</td><td align="right">Save 87.6%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$1.24 / $6.15</td><td align="right">Save 69.3%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>52 · WISA</strong><br>
+<a href="https://askwisa.com">askwisa.com</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.26 / $1.30</td><td align="right">Save 87.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$1.24 / $6.18</td><td align="right">Save 69.1%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>53 · Relay</strong><br>
+<a href="https://www.relay-llm.ru">relay-llm.ru</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.28 / $1.44</td><td align="right">Save 86.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$0.80 / $4.00</td><td align="right">Save 80.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>54 · Void API</strong><br>
+<a href="https://void-api.tech">void-api.tech</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.32 / $1.62</td><td align="right">Save 83.8%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$1.50 / $6.00</td><td align="right">Save 70.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>55 · LanoX</strong><br>
+<a href="https://lanox.ai">lanox.ai</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.33 / $1.67</td><td align="right">Save 83.3%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$1.56 / $7.80</td><td align="right">Save 61.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>56 · TKBK</strong><br>
+<a href="https://tkbk.online/en">tkbk.online/en</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.37 / $1.83</td><td align="right">Save 81.7%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$0.56 / $2.80</td><td align="right">Save 86.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>57 · OpenCheap</strong><br>
+<a href="https://www.opencheap.si">opencheap.si</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.40 / $1.98</td><td align="right">Save 80.2%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.40 / $12.00</td><td align="right">Save 40.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>58 · PhotonMark Codex</strong><br>
+<a href="https://codex.photonmark.com">codex.photonmark.com</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.40 / $2.00</td><td align="right">Save 80.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$0.72 / $3.60</td><td align="right">Save 82.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>59 · MYUSAPI</strong><br>
+<a href="https://myusapi.com/en">myusapi.com/en</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.40 / $2.00</td><td align="right">Save 80.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$1.00 / $5.00</td><td align="right">Save 75.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>60 · ToAPIs</strong><br>
+<a href="https://toapis.com">toapis.com</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.40 / $2.00</td><td align="right">Save 80.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$1.20 / $6.00</td><td align="right">Save 70.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>61 · OpenLux</strong><br>
+<a href="https://www.openlux.ai">www.openlux.ai</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.44 / $2.20</td><td align="right">Save 78.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$0.71 / $3.53</td><td align="right">Save 82.4%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>62 · Zurelay</strong><br>
+<a href="https://www.zurelay.com">www.zurelay.com</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.50 / $2.50</td><td align="right">Save 75.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$1.40 / $7.00</td><td align="right">Save 65.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>63 · Relayer</strong><br>
+<a href="https://www.relayer.id">www.relayer.id</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.59 / $2.93</td><td align="right">Save 70.7%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$3.00 / $15.01</td><td align="right">Save 25.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>64 · TokenLab</strong><br>
+<a href="https://www.tokenlab.sh">www.tokenlab.sh</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.60 / $3.00</td><td align="right">Save 70.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$1.20 / $6.00</td><td align="right">Save 70.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>65 · SmartAIPack</strong><br>
+<a href="https://smartaipack.ru">smartaipack.ru</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.64 / $3.21</td><td align="right">Save 67.9%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$6.32 / $31.71</td><td align="right">Above 58.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>66 · Qubax</strong><br>
+<a href="https://www.qubax.ai">www.qubax.ai</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.81 / $4.05</td><td align="right">Save 59.5%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.28 / $11.40</td><td align="right">Save 43.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>67 · SayGM</strong><br>
+<a href="https://www.saygm.com">www.saygm.com</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$0.82 / $4.12</td><td align="right">Save 59.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.06 / $10.30</td><td align="right">Save 48.5%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>68 · NagaAI</strong><br>
+<a href="https://www.naga.ac">www.naga.ac</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.00 / $5.00</td><td align="right">Save 50.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.00 / $10.00</td><td align="right">Save 50.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>69 · Tokenless</strong><br>
+<a href="https://www.tokenless.store">tokenless.store</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.00 / $5.00</td><td align="right">Save 50.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.00 / $10.00</td><td align="right">Save 50.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>70 · Sozdai AI</strong><br>
+<a href="https://sozdai.ai">sozdai.ai</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.00 / $5.00</td><td align="right">Save 50.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$3.60 / $18.00</td><td align="right">Save 10.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>71 · OdiRouter</strong><br>
+<a href="https://odirouter.ai">odirouter.ai</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.20 / $6.00</td><td align="right">Save 40.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.40 / $12.00</td><td align="right">Save 40.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>72 · ModelGate</strong><br>
+<a href="https://modelgate.ru">modelgate.ru</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.21 / $6.04</td><td align="right">Save 39.6%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$5.32 / $26.58</td><td align="right">Above 32.9%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>73 · Try AI API</strong><br>
+<a href="https://www.tryaiapi.com/en/">tryaiapi.com/en</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.30 / $6.50</td><td align="right">Save 35.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.80 / $14.00</td><td align="right">Save 30.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>74 · OpenCrow</strong><br>
+<a href="https://opencrow.ai/en">opencrow.ai/en</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.36 / $6.80</td><td align="right">Save 32.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$3.40 / $17.00</td><td align="right">Save 15.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>75 · Vikey</strong><br>
+<a href="https://www.vikey.ai">www.vikey.ai</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.37 / $6.85</td><td align="right">Save 31.5%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$1.96 / $7.83</td><td align="right">Save 60.8%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>76 · OnePort AI</strong><br>
+<a href="https://www.oneport.kr">www.oneport.kr</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.39 / $6.97</td><td align="right">Save 30.3%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.79 / $13.94</td><td align="right">Save 30.3%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>77 · NeuroAPI</strong><br>
+<a href="https://neuroapi.host">neuroapi.host</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.45 / $7.27</td><td align="right">Save 27.5%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.91 / $14.55</td><td align="right">Save 27.3%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>78 · NeuroZal</strong><br>
+<a href="https://neurozal.ru">neurozal.ru</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.50 / $7.50</td><td align="right">Save 25.1%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.20 / $11.01</td><td align="right">Save 45.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>79 · reAPI</strong><br>
+<a href="https://www.reapi.ai">www.reapi.ai</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.50 / $7.50</td><td align="right">Save 25.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.80 / $14.00</td><td align="right">Save 30.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>80 · Straitly</strong><br>
+<a href="https://www.straitly.ai">www.straitly.ai</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.60 / $8.00</td><td align="right">Save 20.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$3.20 / $16.00</td><td align="right">Save 20.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>81 · TTAPI</strong><br>
+<a href="https://www.ttapi.io">www.ttapi.io</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.60 / $8.00</td><td align="right">Save 20.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$4.00 / $20.00</td><td align="right">At list</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>82 · Router One</strong><br>
+<a href="https://www.router.one">www.router.one</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.70 / $8.50</td><td align="right">Save 15.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$2.40 / $12.00</td><td align="right">Save 40.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>83 · TokenMix</strong><br>
+<a href="https://www.tokenmix.ai">www.tokenmix.ai</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$1.90 / $9.50</td><td align="right">Save 5.0%</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$3.92 / $19.60</td><td align="right">Save 2.0%</td></tr>
+</tbody>
+<tbody>
+<tr class="relay-info"><td colspan="3">
+<strong>84 · QuickSilver Pro</strong><br>
+<a href="https://www.quicksilverpro.io">quicksilverpro.io</a><br>
+<span class="relay-ratings">Model <strong>Pending</strong> · Feedback <strong>Mixed</strong> · Cache <strong>Average</strong></span>
+</td></tr>
+<tr><th scope="row" align="left">GPT 6.2 Sol</th><td align="right">$2.00 / $10.00</td><td align="right">At list</td></tr>
+<tr><th scope="row" align="left">Claude Opus 5.5</th><td align="right">$1.00 / $5.00</td><td align="right">Save 75.0%</td></tr>
+</tbody>
+</table>
 
 </details>
 
