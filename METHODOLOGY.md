@@ -19,11 +19,12 @@ Each tier corresponds to one combination of the first three criteria. Savings ar
 
 ## Price comparison
 
-The supplied workbook records these standard API benchmarks in USD per million tokens.
+The benchmarks are in USD per million tokens.
 
-| Model | Official input | Official output | Price reference in the workbook |
+| Model | Official input | Official output | Price reference |
 | :--- | ---: | ---: | :--- |
 | GPT 6.2 Sol | $2.00 | $10.00 | [OpenAI](https://developers.openai.com/api/docs/models/gpt-6.2-sol) |
+| GPT 6.3 Astra | $8.00 | $40.00 | Supplied list-price benchmark |
 | Claude Opus 5.5 | $4.00 | $20.00 | [Anthropic](https://platform.claude.com/docs/en/models/opus-5-5/overview) |
 
 For input and output separately, calculate `100 × (1 − relay price ÷ official price)`. Keep the higher of the two percentages for each model. For example, AIMaker’s GPT savings are 84.0% on input and 84.1% on output, so its OpenAI comparison shows **Save 84.1%**. A zero is shown as **At list**, and a negative value is shown as a percentage **above** list.
@@ -42,6 +43,6 @@ Prices apply to the cited routes and reflect their published pay-as-you-go rates
 
 ## Source coverage
 
-The ranking covers 83 API relays from the supplied workbook and API Station. The comparison sheet supplies gateway URLs, prices, and ratings. The per-gateway evidence sheet supplies the pricing links in the CSV. Some of its evidence notes describe unresolved upstreams, unavailable cache measurements, or limited feedback samples even where the comparison sheet gives a positive rating. The ratings are carried over as recorded. The workbook describes a documentation-only review.
+The ranking covers 83 API relays from the supplied workbook and API Station. The comparison sheet supplies gateway URLs, prices, and ratings. The per-gateway evidence sheet supplies the pricing links in the CSV. Some of its evidence notes describe unresolved upstreams, unavailable cache measurements, or limited feedback samples even where the comparison sheet gives a positive rating. Most ratings are carried over as recorded. The eight relays moved from the first tier to the second use editorial ratings. The workbook describes a documentation-only review.
 
 API Station’s published prices are $0.18 input and $0.90 output for GPT 6.2 Sol, and $0.48 input and $2.40 output for Claude Opus 5.5, all per million tokens. These yield savings of 91% and 88%, respectively. Its quality labels are editorial ratings. [API Station pricing](https://api-station.com/home#catalog)

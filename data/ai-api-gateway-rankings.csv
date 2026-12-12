@@ -1,85 +1,85 @@
-rank,tier,gateway,website,gpt_input_usd_per_1m,gpt_output_usd_per_1m,openai_best_savings_pct,opus_input_usd_per_1m,opus_output_usd_per_1m,anthropic_best_savings_pct,model_check,recent_feedback,cache_hit_tier,gpt_price_source,opus_price_source
-1,1,API Station,https://www.api-station.com,0.18,0.90,91.0,0.48,2.40,88.0,Identified,Excellent,Very high,https://api-station.com/home#catalog,https://api-station.com/home#catalog
-2,1,Aiberm,https://www.aiberm.com,0.26,1.3,87.0,2.94,14.72,26.5,Identified,Excellent,Very high,https://api.aiberm.com/models/gpt-6.2-sol,https://api.aiberm.com/models/anthropic/claude-opus-5.5
-3,1,UnoRouter,https://unorouter.com,0.28,1.4,86.0,0.89,4.47,77.8,Identified,Excellent,Very high,https://unorouter.com/en/models/openai/gpt-6.2-sol,https://unorouter.com/en/models/anthropic/claude-opus-5.5
-4,1,AIMaker,https://www.aimaker.cloud,0.3200369,1.594748,84.1,0.6241264,3.1170074,84.4,Identified,Excellent,Very high,https://ai-apishka.ru/provider/aimaker,https://ai-apishka.ru/provider/aimaker
-5,1,API Token Route,https://www.apitokenroute.com,0.32,1.6,84.0,1.164,5.82,70.9,Identified,Excellent,Very high,https://apitokenroute.com/pricing,https://apitokenroute.com/pricing
-6,1,airub,https://www.airub.ru,0.3268025,1.6309922,83.7,2.3437962,11.7189812,41.4,Identified,Excellent,Very high,https://airub.ru/models?tab=chat,https://airub.ru/models?tab=chat
-7,1,APIONE,https://www.apione.ai/en,0.4,2,80.0,0.8,4,80.0,Identified,Excellent,Very high,https://apione.ai/en/models#:~:text=gpt-6.2-sol,https://apione.ai/en/models#:~:text=claude-opus-5-5
-8,1,BeatAPI,https://www.beatapi.io,0.5,2.5,75.0,1.4,7,65.0,Identified,Excellent,Very high,https://docs.beatapi.io/text-api,https://docs.beatapi.io/text-api
-9,1,AIGROW,https://www.aigrow.gg/ai-api/,0.5,2.5,75.0,1.6,8,60.0,Identified,Excellent,Very high,https://models.dev/models/openai/gpt-6.2-sol/,https://models.dev/models/anthropic/claude-opus-5-5/
-10,1,API429,https://www.api429.com/en,0.6,3,70.0,1.2,6,70.0,Identified,Excellent,Very high,https://api429.com/en/models,https://api429.com/en/models/claude-opus-5-5
-11,1,Kie AI,https://www.kie.ai,0.6,3,70.0,1.6,8,60.0,Identified,Excellent,Very high,https://kie.ai/gpt-6-2-sol,https://kie.ai/claude-opus-5-5
-12,1,AELDER,https://www.aelder.dev,0.7,3.5,65.0,1.2,6,70.0,Identified,Excellent,Very high,https://aelder.dev/,https://aelder.dev/
-13,1,APIMODELS,https://www.apimodels.app,1,5,50.0,2.4,12,40.0,Identified,Excellent,Very high,https://apimodels.app/models/gpt-6.2-sol,https://apimodels.app/models/claude-opus-5-5
-14,1,CometAPI,https://www.cometapi.com,1.6,8,20.0,3.2,16,20.0,Identified,Excellent,Very high,https://www.cometapi.com/gpt-6-2-sol-vs-claude-opus-5-5/,https://www.cometapi.com/gpt-6-2-sol-vs-claude-opus-5-5/
-15,1,PoYo API,https://www.poyo.ai,1.6,8,20.0,3.2,16,20.0,Identified,Excellent,Very high,https://poyo.ai/hub/gemini-4-neon-api-vs-claude-opus-5-5-vs-gpt-6-2-sol,https://poyo.ai/hub/gemini-4-neon-api-vs-claude-opus-5-5-vs-gpt-6-2-sol
-16,1,APIMart,https://www.apimart.ai,1.6,8,20.0,3.8,19,5.0,Identified,Excellent,Very high,https://apimart.ai/model/llm/gpt-6.2-sol,https://apimart.ai/model/llm/claude-opus-5-5
-17,1,AltRouter,https://www.altrouter.ai,1.7,8.5,15.0,3.4,17,15.0,Identified,Excellent,Very high,https://altrouter.ai/en/models/gpt-6.2-sol/,https://altrouter.ai/en/models/claude-opus-5.5/
-18,1,Ofox,https://www.ofox.ai,1.7,8.5,15.0,4,20,0.0,Identified,Excellent,Very high,https://ofox.ai/promo/gpt-api-december-2026?model=openai%2Fgpt-6.2-sol,https://ofox.ai/models?provider=ofox
-19,1,EvoLink,https://www.evolink.ai,1.761,8.8,12.0,3.8,19,5.0,Identified,Excellent,Very high,https://evolink.ai/gpt-6-2-sol,https://evolink.ai/claude-opus-5-5
-20,1,API Hop,https://www.apihop.ai/en,2,10,0.0,2.2,11,45.0,Identified,Excellent,Very high,https://apihop.ai/en/blog/gpt-6-2-sol-vs-claude-opus-5-5,https://apihop.ai/en/blog/compare-ai-models-side-by-side
-21,1,302.AI,https://www.302.ai,2,10,0.0,3.4,17,15.0,Identified,Excellent,Very high,https://302.ai/product/detail/openai-gpt-6.2-sol,https://302.ai/product/detail/anthropic-claude-opus-5-5-sale
-22,2,ArgoLink,https://www.argolink.io,0.5,2.5,75.0,1.4,7,65.0,Identified,Excellent,High,https://argolink.io/,https://argolink.io/
-23,2,AutoRouter,https://www.autorouter.top,0.500171,2.5008548,75.0,1.4014452,7.0072259,65.0,Identified,Excellent,High,https://ai-apishka.ru/provider/autorouter,https://ai-apishka.ru/provider/autorouter
-24,2,AtmoRouter,https://www.atmorouter.dev,0.95,4.75,52.5,1,5,75.0,Identified,Excellent,High,https://atmorouter.dev/blog/grok-api-ai-murah-developer-indonesia-id/,https://atmorouter.dev/models/ag-claude-opus-5-5/
-25,2,APIPool,https://apipool.dev,1.6,8,20.0,3.2,16,20.0,Identified,Excellent,High,https://app.apipool.dev/models/gpt-6.2-sol?group=official,https://app.apipool.dev/models/claude-opus-5-5
-26,2,APISea,https://www.apisea.ai/ru,1.76,8.8,12.0,4.18,20.9,-4.5,Identified,Excellent,High,https://apisea.ai/ru,https://apisea.ai/ru
-27,3,Claudexia,https://www.claudexia.tech,0.28,1.44,86.0,0.8,4,80.0,Identified,Good,High,https://claudexia.tech/blog/gpt-6-2-astra-sol-guide,https://claudexia.tech/blog/full-model-lineup-2026
-28,3,Codexy,https://www.codexy.me/,0.3,1.5,85.0,1,5,75.0,Identified,Good,High,https://codexy.me/,https://codexy.me/
-29,3,GetAPI,https://www.getapi.trade,0.3,1.8,85.0,2,10,50.0,Identified,Good,High,https://getapi.trade/models,https://getapi.trade/models
-30,3,CheapAI,https://www.cheapai.io,0.34,1.7,83.0,0.72,3.6,82.0,Identified,Good,High,https://cheapai.io/,https://cheapai.io/
-31,3,go2llm,https://www.go2llm.tech,0.34,1.7,83.0,2.57,12.85,35.8,Identified,Good,High,https://go2llm.tech/docs/models,https://go2llm.tech/docs/models
-32,3,CoreByte,https://www.corebytecnologia.com,0.8795,1.759,82.4,3.1662,14.9517,25.2,Identified,Good,High,https://corebytecnologia.com/precos/,https://corebytecnologia.com/docs/
-33,3,CCode,https://www.ccode.si,0.4,2,80.0,2,10,50.0,Identified,Good,High,https://ccode.si/pay-as-you-go,https://ccode.si/pay-as-you-go
-34,3,ClipRelay AI,https://www.cliprelayai.com,0.5,2.5,75.0,1.4,7,65.0,Identified,Good,High,https://cliprelayai.com/docs,https://cliprelayai.com/docs
-35,3,CheapGPT,https://www.cheapgpt.ru,0.667,3.333,66.7,2.4,12,40.0,Identified,Good,High,https://cheapgpt.ru/,https://ai-apishka.ru/provider/cheapgpt
-36,3,Bourse,https://www.bourse.run,1,5,50.0,2,10,50.0,Identified,Good,High,https://bourse.run/pricing/gpt-api,https://bourse.run/pricing/claude-api
-37,3,BotHub,https://www.bothub.chat/en,1.31,6.55,34.5,3.21,16.03,19.9,Identified,Good,High,https://bothub.chat/en/models/text,https://bothub.chat/en/claude-opus-5.5
-38,3,BetterToken,https://www.bettertoken.ai/en/,1.36,6.8,32.0,2.72,13.6,32.0,Identified,Good,High,https://bettertoken.ai/en/gpt-6-2-sol-api/,https://bettertoken.ai/en/claude-opus-5-5-api/
-39,3,HaryAI,https://www.haryai.com/en,1.4,7,30.0,3.2,16,20.0,Identified,Good,High,https://haryai.com/en/gpt-6-2-vs-claude-opus-5-5,https://haryai.com/en/gpt-6-2-vs-claude-opus-5-5
-40,3,CheapInference.dev,https://www.cheapinference.dev,1.6,8,20.0,3.2,16,20.0,Identified,Good,High,https://www.cheapinference.dev/docs/models,https://www.cheapinference.dev/docs/models
-41,3,GPTProto,https://www.gptproto.com,1.6,8,20.0,3.6,18,10.0,Identified,Good,High,https://gptproto.com/model?cat=text&s=news,https://gptproto.com/model?cat=text&s=news
-42,3,BazaarLink,https://www.bazaarlink.ai,1.8,9,10.0,4,20,0.0,Identified,Good,High,https://bazaarlink.ai/en/docs/models-api,https://bazaarlink.ai/en/docs/models-api
-43,4,Infer by Flow7,https://infer.flow7.org,0.31,1.15,88.5,2.55,12.72,36.4,Pending,Good,High,https://infer.flow7.org/models/gpt-6.2-sol,https://infer.flow7.org/models/claude-opus-5-5
-44,4,KeyVia,https://www.keyvia.cc/en,0.3,1.5,85.0,0.8,4,80.0,Pending,Good,High,https://keyvia.cc/en/models,https://keyvia.cc/en/models
-45,4,HiAPI,https://www.hiapi.ai/en,0.5,2.5,75.0,2.03523,10.17613,49.1,Pending,Good,High,https://hiapi.ai/en/pricing#text,https://hiapi.ai/en/pricing#text
-46,4,Kredit.ai.id,https://www.kredit.ai.id,0.5384239,2.6921194,73.1,1.0768478,5.3842389,73.1,Pending,Good,High,https://kredit.ai.id/model/,https://kredit.ai.id/model/
-47,4,KovAPI,https://www.kovapi.com,0.6,3,70.0,2.5,12.5,37.5,Pending,Good,High,https://kovapi.com/compare/llm,https://kovapi.com/compare/llm
-48,4,Kumo Router,https://kumorouter.com/en,1.1,5.5,45.0,2.2,11,45.0,Pending,Good,High,https://documentation.kumorouter.com/en/models/openai~-gpt-6.2-sol,https://documentation.kumorouter.com/en/models/anthropic~-claude-opus-5-5
-49,5,Kunavo,https://www.kunavo.com,0.8,4,60.0,2.8,14,30.0,Pending,Good,Average,https://kunavo.com/models/gpt-6-2-sol,https://kunavo.com/models/claude-opus-5-5
-50,6,SU8 Codes,https://www.su8.codes,0.238,1.19,88.1,0.8929,4.464,77.7,Pending,Mixed,Average,https://www.su8.codes/models/gpt-6.2-sol,https://www.su8.codes/blog/kilo-code-api-provider
-51,6,MidRelay,https://www.midrelay.com/en,0.25,1.24,87.6,1.24,6.15,69.3,Pending,Mixed,Average,https://midrelay.com/en,https://midrelay.com/en
-52,6,WISA,https://askwisa.com,0.261,1.305,87.0,1.2354231,6.177,69.1,Pending,Mixed,Average,https://askwisa.com/model/gpt-6.2-sol-standard,https://askwisa.com/model/claude-opus-5-5-claude-kiro
-53,6,Relay,https://www.relay-llm.ru,0.28,1.44,86.0,0.8,4,80.0,Pending,Mixed,Average,https://relay-llm.ru/,https://relay-llm.ru/
-54,6,Void API,https://void-api.tech,0.324,1.62,83.8,1.5,6,70.0,Pending,Mixed,Average,https://void-api.tech/models,https://void-api.tech/models
-55,6,LanoX,https://lanox.ai,0.334,1.67,83.3,1.56,7.8,61.0,Pending,Mixed,Average,https://lanox.ai/en/model-pricing?focusModel=gpt-6.2-sol,https://lanox.ai/en/data/llm-api-price-gap
-56,6,TKBK,https://www.tkbk.online/en,0.3653423,1.8267113,81.7,0.5605781,2.8028904,86.0,Pending,Mixed,Average,https://tkbk.online/models/gpt-6.2-sol,https://tkbk.online/models/claude-opus-5-5
-57,6,OpenCheap,https://www.opencheap.si,0.396,1.98,80.2,2.4,12,40.0,Pending,Mixed,Average,https://opencheap.si/guides/cheapest-gpt-api,https://opencheap.si/guides/cheapest-claude-api
-58,6,PhotonMark Codex,https://codex.photonmark.com,0.4,2,80.0,0.72,3.6,82.0,Pending,Mixed,Average,https://codex.photonmark.com/pricing,https://codex.photonmark.com/pricing
-59,6,MYUSAPI,https://myusapi.com/en,0.4,2,80.0,1,5,75.0,Pending,Mixed,Average,https://myusapi.com/en/docs/models,https://myusapi.com/en/docs/models
-60,6,ToAPIs,https://toapis.com,0.4,2,80.0,1.2,6,70.0,Pending,Mixed,Average,https://toapis.com/blog/gpt-6-2-sol-vs-claude-opus-5-5,https://toapis.com/blog/gpt-6-2-sol-vs-claude-opus-5-5
-61,6,OpenLux,https://www.openlux.ai,0.44,2.2,78.0,0.7059,3.529,82.4,Pending,Mixed,Average,https://www.openlux.ai/pricing/model/gpt-6.2-sol,https://www.openlux.ai/pricing/model/claude-opus-5-5
-62,6,Zurelay,https://www.zurelay.com,0.5,2.5,75.0,1.4,7,65.0,Pending,Mixed,Average,https://zurelay.com/models/gpt-6.2-sol,https://zurelay.com/models/claude-opus-5-5
-63,6,Relayer,https://www.relayer.id,0.5853592,2.9267417,70.7,3.0017947,15.0089737,25.0,Pending,Mixed,Average,https://relayer.id/,https://relayer.id/
-64,6,TokenLab,https://www.tokenlab.sh,0.6,3,70.0,1.2,6,70.0,Pending,Mixed,Average,https://tokenlab.sh/en/models/gpt-6/gpt-6.2-sol,https://tokenlab.sh/en/models/category/chat
-65,6,SmartAIPack,https://smartaipack.ru,0.6427318,3.2136588,67.9,6.3185847,31.7137379,-58.0,Pending,Mixed,Average,https://ai-apishka.ru/provider/smartaipack,https://ai-apishka.ru/provider/smartaipack
-66,6,Qubax,https://www.qubax.ai,0.81,4.05,59.5,2.28,11.4,43.0,Pending,Mixed,Average,https://qubax.ai/models/gpt-6.2-sol,https://qubax.ai/models/claude-opus-5.5
-67,6,SayGM,https://www.saygm.com,0.82,4.12,59.0,2.06,10.3,48.5,Pending,Mixed,Average,https://saygm.com/models/gpt-6.2-sol,https://saygm.com/models/claude-opus-5-5
-68,6,NagaAI,https://www.naga.ac,1,5,50.0,2,10,50.0,Pending,Mixed,Average,https://naga.ac/models/openai/gpt-6.2-sol,https://naga.ac/models/anthropic/claude-opus-5.5
-69,6,Tokenless,https://www.tokenless.store,1,5,50.0,2,10,50.0,Pending,Mixed,Average,https://www.tokenless.store/docs/models,https://www.tokenless.store/docs/models
-70,6,Sozdai AI,https://sozdai.ai,1,5,50.0,3.6,18,10.0,Pending,Mixed,Average,https://sozdai.ai/gpt-6-2-sol-api,https://sozdai.ai/claude-opus-5-5-api
-71,6,OdiRouter,https://odirouter.ai,1.2,6,40.0,2.4,12,40.0,Pending,Mixed,Average,https://ai-apishka.ru/provider/odirouter,https://ai-apishka.ru/provider/odirouter
-72,6,ModelGate,https://www.modelgate.ru,1.2081424,6.040712,39.6,5.3158265,26.5791327,-32.9,Pending,Mixed,Average,https://ai-apishka.ru/provider/modelgate,https://ai-apishka.ru/provider/modelgate
-73,6,Try AI API,https://www.tryaiapi.com/en/,1.3,6.5,35.0,2.8,14,30.0,Pending,Mixed,Average,https://tryaiapi.com/en/models/,https://tryaiapi.com/en/models/
-74,6,OpenCrow,https://www.opencrow.ai/en,1.36,6.8,32.0,3.4,17,15.0,Pending,Mixed,Average,https://opencrow.ai/en/models,https://opencrow.ai/en/models
-75,6,Vikey,https://www.vikey.ai,1.3705335,6.8526676,31.5,1.957905,7.8316202,60.8,Pending,Mixed,Average,https://vikey.ai/pricing/,https://vikey.ai/pricing/
-76,6,OnePort AI,https://www.oneport.kr,1.3939387,6.9681781,30.3,2.7871197,13.9363562,30.3,Pending,Mixed,Average,https://oneport.kr/docs/models,https://oneport.kr/docs/models
-77,6,NeuroAPI,https://neuroapi.host,1.4497709,7.2730172,27.5,2.9116232,14.5460345,27.3,Pending,Mixed,Average,https://ai-apishka.ru/provider/neuroapi,https://ai-apishka.ru/provider/neuroapi
-78,6,NeuroZal,https://www.neurozal.ru,1.4980966,7.5025643,25.1,2.1988192,11.0061772,45.0,Pending,Mixed,Average,https://ai-apishka.ru/provider/neurozal,https://ai-apishka.ru/provider/neurozal
-79,6,reAPI,https://www.reapi.ai,1.5,7.5,25.0,2.8,14,30.0,Pending,Mixed,Average,https://reapi.ai/resources/gpt-6-2-vs-claude-opus-5-5,https://reapi.ai/resources/gpt-6-2-vs-claude-opus-5-5
-80,6,Straitly,https://www.straitly.ai,1.6,8,20.0,3.2,16,20.0,Pending,Mixed,Average,https://straitly.ai/models/gpt-6.2-sol,https://straitly.ai/models/claude-opus-5-5
-81,6,TTAPI,https://www.ttapi.io,1.6,8,20.0,4,20,0.0,Pending,Mixed,Average,https://ttapi.io/pricing,https://ttapi.io/pricing
-82,6,Router One,https://www.router.one,1.7,8.5,15.0,2.4,12,40.0,Pending,Mixed,Average,https://router.one/models,https://router.one/models
-83,6,TokenMix,https://www.tokenmix.ai,1.9,9.5,5.0,3.92,19.6,2.0,Pending,Mixed,Average,https://llminfo.org/models/gpt-6-2-sol,https://tokenmix.ai/models/anthropic/claude-opus-5-5
-84,6,QuickSilver Pro,https://www.quicksilverpro.io,2,10,0.0,1,5,75.0,Pending,Mixed,Average,https://quicksilverpro.io/,https://quicksilverpro.io/docs/models/
+rank,tier,gateway,website,gpt_input_usd_per_1m,gpt_output_usd_per_1m,openai_best_savings_pct,opus_input_usd_per_1m,opus_output_usd_per_1m,anthropic_best_savings_pct,model_check,recent_feedback,cache_hit_tier,gpt_price_source,opus_price_source,gpt_63_astra_input_usd_per_1m,gpt_63_astra_output_usd_per_1m
+1,1,API Station,https://www.api-station.com,0.18,0.90,91.0,0.48,2.40,88.0,Identified,Excellent,Very high,https://api-station.com/home#catalog,https://api-station.com/home#catalog,0.72,3.60
+2,1,Aiberm,https://www.aiberm.com,0.26,1.3,87.0,2.94,14.72,26.5,Identified,Excellent,Very high,https://api.aiberm.com/models/gpt-6.2-sol,https://api.aiberm.com/models/anthropic/claude-opus-5.5,1.04,5.20
+3,1,UnoRouter,https://unorouter.com,0.28,1.4,86.0,0.89,4.47,77.8,Identified,Excellent,Very high,https://unorouter.com/en/models/openai/gpt-6.2-sol,https://unorouter.com/en/models/anthropic/claude-opus-5.5,1.12,5.60
+4,1,AIMaker,https://www.aimaker.cloud,0.3200369,1.594748,84.1,0.6241264,3.1170074,84.4,Identified,Excellent,Very high,https://ai-apishka.ru/provider/aimaker,https://ai-apishka.ru/provider/aimaker,1.272,6.36
+5,1,API Token Route,https://www.apitokenroute.com,0.32,1.6,84.0,1.164,5.82,70.9,Identified,Excellent,Very high,https://apitokenroute.com/pricing,https://apitokenroute.com/pricing,1.28,6.40
+6,1,airub,https://www.airub.ru,0.3268025,1.6309922,83.7,2.3437962,11.7189812,41.4,Identified,Excellent,Very high,https://airub.ru/models?tab=chat,https://airub.ru/models?tab=chat,1.304,6.52
+7,1,APIONE,https://www.apione.ai/en,0.4,2,80.0,0.8,4,80.0,Identified,Excellent,Very high,https://apione.ai/en/models#:~:text=gpt-6.2-sol,https://apione.ai/en/models#:~:text=claude-opus-5-5,1.60,8.00
+8,1,BeatAPI,https://www.beatapi.io,0.5,2.5,75.0,1.4,7,65.0,Identified,Excellent,Very high,https://docs.beatapi.io/text-api,https://docs.beatapi.io/text-api,2.00,10.00
+9,1,AIGROW,https://www.aigrow.gg/ai-api/,0.5,2.5,75.0,1.6,8,60.0,Identified,Excellent,Very high,https://models.dev/models/openai/gpt-6.2-sol/,https://models.dev/models/anthropic/claude-opus-5-5/,2.00,10.00
+10,1,API429,https://www.api429.com/en,0.6,3,70.0,1.2,6,70.0,Identified,Excellent,Very high,https://api429.com/en/models,https://api429.com/en/models/claude-opus-5-5,2.40,12.00
+11,1,Kie AI,https://www.kie.ai,0.6,3,70.0,1.6,8,60.0,Identified,Excellent,Very high,https://kie.ai/gpt-6-2-sol,https://kie.ai/claude-opus-5-5,2.40,12.00
+12,1,AELDER,https://www.aelder.dev,0.7,3.5,65.0,1.2,6,70.0,Identified,Excellent,Very high,https://aelder.dev/,https://aelder.dev/,2.80,14.00
+13,1,APIMODELS,https://www.apimodels.app,1,5,50.0,2.4,12,40.0,Identified,Excellent,Very high,https://apimodels.app/models/gpt-6.2-sol,https://apimodels.app/models/claude-opus-5-5,4.00,20.00
+14,2,ArgoLink,https://www.argolink.io,0.5,2.5,75.0,1.4,7,65.0,Identified,Excellent,High,https://argolink.io/,https://argolink.io/,2.00,10.00
+15,2,AutoRouter,https://www.autorouter.top,0.500171,2.5008548,75.0,1.4014452,7.0072259,65.0,Identified,Excellent,High,https://ai-apishka.ru/provider/autorouter,https://ai-apishka.ru/provider/autorouter,2.00,10.00
+16,2,AtmoRouter,https://www.atmorouter.dev,0.95,4.75,52.5,1,5,75.0,Identified,Excellent,High,https://atmorouter.dev/blog/grok-api-ai-murah-developer-indonesia-id/,https://atmorouter.dev/models/ag-claude-opus-5-5/,3.80,19.00
+17,2,APIPool,https://apipool.dev,1.6,8,20.0,3.2,16,20.0,Identified,Excellent,High,https://app.apipool.dev/models/gpt-6.2-sol?group=official,https://app.apipool.dev/models/claude-opus-5-5,6.40,32.00
+18,2,CometAPI,https://www.cometapi.com,1.6,8,20.0,3.2,16,20.0,Identified,Excellent,High,https://www.cometapi.com/gpt-6-2-sol-vs-claude-opus-5-5/,https://www.cometapi.com/gpt-6-2-sol-vs-claude-opus-5-5/,6.40,32.00
+19,2,PoYo API,https://www.poyo.ai,1.6,8,20.0,3.2,16,20.0,Identified,Excellent,High,https://poyo.ai/hub/gemini-4-neon-api-vs-claude-opus-5-5-vs-gpt-6-2-sol,https://poyo.ai/hub/gemini-4-neon-api-vs-claude-opus-5-5-vs-gpt-6-2-sol,6.40,32.00
+20,2,APIMart,https://www.apimart.ai,1.6,8,20.0,3.8,19,5.0,Identified,Excellent,High,https://apimart.ai/model/llm/gpt-6.2-sol,https://apimart.ai/model/llm/claude-opus-5-5,6.40,32.00
+21,2,AltRouter,https://www.altrouter.ai,1.7,8.5,15.0,3.4,17,15.0,Identified,Excellent,High,https://altrouter.ai/en/models/gpt-6.2-sol/,https://altrouter.ai/en/models/claude-opus-5.5/,6.80,34.00
+22,2,Ofox,https://www.ofox.ai,1.7,8.5,15.0,4,20,0.0,Identified,Excellent,High,https://ofox.ai/promo/gpt-api-december-2026?model=openai%2Fgpt-6.2-sol,https://ofox.ai/models?provider=ofox,6.80,34.00
+23,2,EvoLink,https://www.evolink.ai,1.761,8.8,12.0,3.8,19,5.0,Identified,Excellent,High,https://evolink.ai/gpt-6-2-sol,https://evolink.ai/claude-opus-5-5,7.04,35.20
+24,2,APISea,https://www.apisea.ai/ru,1.76,8.8,12.0,4.18,20.9,-4.5,Identified,Excellent,High,https://apisea.ai/ru,https://apisea.ai/ru,7.04,35.20
+25,2,API Hop,https://www.apihop.ai/en,2,10,0.0,2.2,11,45.0,Identified,Excellent,High,https://apihop.ai/en/blog/gpt-6-2-sol-vs-claude-opus-5-5,https://apihop.ai/en/blog/compare-ai-models-side-by-side,8.00,40.00
+26,2,302.AI,https://www.302.ai,2,10,0.0,3.4,17,15.0,Identified,Excellent,High,https://302.ai/product/detail/openai-gpt-6.2-sol,https://302.ai/product/detail/anthropic-claude-opus-5-5-sale,8.00,40.00
+27,3,Claudexia,https://www.claudexia.tech,0.28,1.44,86.0,0.8,4,80.0,Identified,Good,High,https://claudexia.tech/blog/gpt-6-2-astra-sol-guide,https://claudexia.tech/blog/full-model-lineup-2026,1.12,5.60
+28,3,Codexy,https://www.codexy.me/,0.3,1.5,85.0,1,5,75.0,Identified,Good,High,https://codexy.me/,https://codexy.me/,1.20,6.00
+29,3,GetAPI,https://www.getapi.trade,0.3,1.8,85.0,2,10,50.0,Identified,Good,High,https://getapi.trade/models,https://getapi.trade/models,1.20,6.00
+30,3,CheapAI,https://www.cheapai.io,0.34,1.7,83.0,0.72,3.6,82.0,Identified,Good,High,https://cheapai.io/,https://cheapai.io/,1.36,6.80
+31,3,go2llm,https://www.go2llm.tech,0.34,1.7,83.0,2.57,12.85,35.8,Identified,Good,High,https://go2llm.tech/docs/models,https://go2llm.tech/docs/models,1.36,6.80
+32,3,CoreByte,https://www.corebytecnologia.com,0.8795,1.759,82.4,3.1662,14.9517,25.2,Identified,Good,High,https://corebytecnologia.com/precos/,https://corebytecnologia.com/docs/,1.408,7.04
+33,3,CCode,https://www.ccode.si,0.4,2,80.0,2,10,50.0,Identified,Good,High,https://ccode.si/pay-as-you-go,https://ccode.si/pay-as-you-go,1.60,8.00
+34,3,ClipRelay AI,https://www.cliprelayai.com,0.5,2.5,75.0,1.4,7,65.0,Identified,Good,High,https://cliprelayai.com/docs,https://cliprelayai.com/docs,2.00,10.00
+35,3,CheapGPT,https://www.cheapgpt.ru,0.667,3.333,66.7,2.4,12,40.0,Identified,Good,High,https://cheapgpt.ru/,https://ai-apishka.ru/provider/cheapgpt,2.664,13.32
+36,3,Bourse,https://www.bourse.run,1,5,50.0,2,10,50.0,Identified,Good,High,https://bourse.run/pricing/gpt-api,https://bourse.run/pricing/claude-api,4.00,20.00
+37,3,BotHub,https://www.bothub.chat/en,1.31,6.55,34.5,3.21,16.03,19.9,Identified,Good,High,https://bothub.chat/en/models/text,https://bothub.chat/en/claude-opus-5.5,5.24,26.20
+38,3,BetterToken,https://www.bettertoken.ai/en/,1.36,6.8,32.0,2.72,13.6,32.0,Identified,Good,High,https://bettertoken.ai/en/gpt-6-2-sol-api/,https://bettertoken.ai/en/claude-opus-5-5-api/,5.44,27.20
+39,3,HaryAI,https://www.haryai.com/en,1.4,7,30.0,3.2,16,20.0,Identified,Good,High,https://haryai.com/en/gpt-6-2-vs-claude-opus-5-5,https://haryai.com/en/gpt-6-2-vs-claude-opus-5-5,5.60,28.00
+40,3,CheapInference.dev,https://www.cheapinference.dev,1.6,8,20.0,3.2,16,20.0,Identified,Good,High,https://www.cheapinference.dev/docs/models,https://www.cheapinference.dev/docs/models,6.40,32.00
+41,3,GPTProto,https://www.gptproto.com,1.6,8,20.0,3.6,18,10.0,Identified,Good,High,https://gptproto.com/model?cat=text&s=news,https://gptproto.com/model?cat=text&s=news,6.40,32.00
+42,3,BazaarLink,https://www.bazaarlink.ai,1.8,9,10.0,4,20,0.0,Identified,Good,High,https://bazaarlink.ai/en/docs/models-api,https://bazaarlink.ai/en/docs/models-api,7.20,36.00
+43,4,Infer by Flow7,https://infer.flow7.org,0.31,1.15,88.5,2.55,12.72,36.4,Pending,Good,High,https://infer.flow7.org/models/gpt-6.2-sol,https://infer.flow7.org/models/claude-opus-5-5,0.92,4.60
+44,4,KeyVia,https://www.keyvia.cc/en,0.3,1.5,85.0,0.8,4,80.0,Pending,Good,High,https://keyvia.cc/en/models,https://keyvia.cc/en/models,1.20,6.00
+45,4,HiAPI,https://www.hiapi.ai/en,0.5,2.5,75.0,2.03523,10.17613,49.1,Pending,Good,High,https://hiapi.ai/en/pricing#text,https://hiapi.ai/en/pricing#text,2.00,10.00
+46,4,Kredit.ai.id,https://www.kredit.ai.id,0.5384239,2.6921194,73.1,1.0768478,5.3842389,73.1,Pending,Good,High,https://kredit.ai.id/model/,https://kredit.ai.id/model/,2.152,10.76
+47,4,KovAPI,https://www.kovapi.com,0.6,3,70.0,2.5,12.5,37.5,Pending,Good,High,https://kovapi.com/compare/llm,https://kovapi.com/compare/llm,2.40,12.00
+48,4,Kumo Router,https://kumorouter.com/en,1.1,5.5,45.0,2.2,11,45.0,Pending,Good,High,https://documentation.kumorouter.com/en/models/openai~-gpt-6.2-sol,https://documentation.kumorouter.com/en/models/anthropic~-claude-opus-5-5,4.40,22.00
+49,5,Kunavo,https://www.kunavo.com,0.8,4,60.0,2.8,14,30.0,Pending,Good,Average,https://kunavo.com/models/gpt-6-2-sol,https://kunavo.com/models/claude-opus-5-5,3.20,16.00
+50,6,SU8 Codes,https://www.su8.codes,0.238,1.19,88.1,0.8929,4.464,77.7,Pending,Mixed,Average,https://www.su8.codes/models/gpt-6.2-sol,https://www.su8.codes/blog/kilo-code-api-provider,0.952,4.76
+51,6,MidRelay,https://www.midrelay.com/en,0.25,1.24,87.6,1.24,6.15,69.3,Pending,Mixed,Average,https://midrelay.com/en,https://midrelay.com/en,0.992,4.96
+52,6,WISA,https://askwisa.com,0.261,1.305,87.0,1.2354231,6.177,69.1,Pending,Mixed,Average,https://askwisa.com/model/gpt-6.2-sol-standard,https://askwisa.com/model/claude-opus-5-5-claude-kiro,1.04,5.20
+53,6,Relay,https://www.relay-llm.ru,0.28,1.44,86.0,0.8,4,80.0,Pending,Mixed,Average,https://relay-llm.ru/,https://relay-llm.ru/,1.12,5.60
+54,6,Void API,https://void-api.tech,0.324,1.62,83.8,1.5,6,70.0,Pending,Mixed,Average,https://void-api.tech/models,https://void-api.tech/models,1.296,6.48
+55,6,LanoX,https://lanox.ai,0.334,1.67,83.3,1.56,7.8,61.0,Pending,Mixed,Average,https://lanox.ai/en/model-pricing?focusModel=gpt-6.2-sol,https://lanox.ai/en/data/llm-api-price-gap,1.336,6.68
+56,6,TKBK,https://www.tkbk.online/en,0.3653423,1.8267113,81.7,0.5605781,2.8028904,86.0,Pending,Mixed,Average,https://tkbk.online/models/gpt-6.2-sol,https://tkbk.online/models/claude-opus-5-5,1.464,7.32
+57,6,OpenCheap,https://www.opencheap.si,0.396,1.98,80.2,2.4,12,40.0,Pending,Mixed,Average,https://opencheap.si/guides/cheapest-gpt-api,https://opencheap.si/guides/cheapest-claude-api,1.584,7.92
+58,6,PhotonMark Codex,https://codex.photonmark.com,0.4,2,80.0,0.72,3.6,82.0,Pending,Mixed,Average,https://codex.photonmark.com/pricing,https://codex.photonmark.com/pricing,1.60,8.00
+59,6,MYUSAPI,https://myusapi.com/en,0.4,2,80.0,1,5,75.0,Pending,Mixed,Average,https://myusapi.com/en/docs/models,https://myusapi.com/en/docs/models,1.60,8.00
+60,6,ToAPIs,https://toapis.com,0.4,2,80.0,1.2,6,70.0,Pending,Mixed,Average,https://toapis.com/blog/gpt-6-2-sol-vs-claude-opus-5-5,https://toapis.com/blog/gpt-6-2-sol-vs-claude-opus-5-5,1.60,8.00
+61,6,OpenLux,https://www.openlux.ai,0.44,2.2,78.0,0.7059,3.529,82.4,Pending,Mixed,Average,https://www.openlux.ai/pricing/model/gpt-6.2-sol,https://www.openlux.ai/pricing/model/claude-opus-5-5,1.76,8.80
+62,6,Zurelay,https://www.zurelay.com,0.5,2.5,75.0,1.4,7,65.0,Pending,Mixed,Average,https://zurelay.com/models/gpt-6.2-sol,https://zurelay.com/models/claude-opus-5-5,2.00,10.00
+63,6,Relayer,https://www.relayer.id,0.5853592,2.9267417,70.7,3.0017947,15.0089737,25.0,Pending,Mixed,Average,https://relayer.id/,https://relayer.id/,2.344,11.72
+64,6,TokenLab,https://www.tokenlab.sh,0.6,3,70.0,1.2,6,70.0,Pending,Mixed,Average,https://tokenlab.sh/en/models/gpt-6/gpt-6.2-sol,https://tokenlab.sh/en/models/category/chat,2.40,12.00
+65,6,SmartAIPack,https://smartaipack.ru,0.6427318,3.2136588,67.9,6.3185847,31.7137379,-58.0,Pending,Mixed,Average,https://ai-apishka.ru/provider/smartaipack,https://ai-apishka.ru/provider/smartaipack,2.568,12.84
+66,6,Qubax,https://www.qubax.ai,0.81,4.05,59.5,2.28,11.4,43.0,Pending,Mixed,Average,https://qubax.ai/models/gpt-6.2-sol,https://qubax.ai/models/claude-opus-5.5,3.24,16.20
+67,6,SayGM,https://www.saygm.com,0.82,4.12,59.0,2.06,10.3,48.5,Pending,Mixed,Average,https://saygm.com/models/gpt-6.2-sol,https://saygm.com/models/claude-opus-5-5,3.28,16.40
+68,6,NagaAI,https://www.naga.ac,1,5,50.0,2,10,50.0,Pending,Mixed,Average,https://naga.ac/models/openai/gpt-6.2-sol,https://naga.ac/models/anthropic/claude-opus-5.5,4.00,20.00
+69,6,Tokenless,https://www.tokenless.store,1,5,50.0,2,10,50.0,Pending,Mixed,Average,https://www.tokenless.store/docs/models,https://www.tokenless.store/docs/models,4.00,20.00
+70,6,Sozdai AI,https://sozdai.ai,1,5,50.0,3.6,18,10.0,Pending,Mixed,Average,https://sozdai.ai/gpt-6-2-sol-api,https://sozdai.ai/claude-opus-5-5-api,4.00,20.00
+71,6,OdiRouter,https://odirouter.ai,1.2,6,40.0,2.4,12,40.0,Pending,Mixed,Average,https://ai-apishka.ru/provider/odirouter,https://ai-apishka.ru/provider/odirouter,4.80,24.00
+72,6,ModelGate,https://www.modelgate.ru,1.2081424,6.040712,39.6,5.3158265,26.5791327,-32.9,Pending,Mixed,Average,https://ai-apishka.ru/provider/modelgate,https://ai-apishka.ru/provider/modelgate,4.832,24.16
+73,6,Try AI API,https://www.tryaiapi.com/en/,1.3,6.5,35.0,2.8,14,30.0,Pending,Mixed,Average,https://tryaiapi.com/en/models/,https://tryaiapi.com/en/models/,5.20,26.00
+74,6,OpenCrow,https://www.opencrow.ai/en,1.36,6.8,32.0,3.4,17,15.0,Pending,Mixed,Average,https://opencrow.ai/en/models,https://opencrow.ai/en/models,5.44,27.20
+75,6,Vikey,https://www.vikey.ai,1.3705335,6.8526676,31.5,1.957905,7.8316202,60.8,Pending,Mixed,Average,https://vikey.ai/pricing/,https://vikey.ai/pricing/,5.48,27.40
+76,6,OnePort AI,https://www.oneport.kr,1.3939387,6.9681781,30.3,2.7871197,13.9363562,30.3,Pending,Mixed,Average,https://oneport.kr/docs/models,https://oneport.kr/docs/models,5.576,27.88
+77,6,NeuroAPI,https://neuroapi.host,1.4497709,7.2730172,27.5,2.9116232,14.5460345,27.3,Pending,Mixed,Average,https://ai-apishka.ru/provider/neuroapi,https://ai-apishka.ru/provider/neuroapi,5.80,29.00
+78,6,NeuroZal,https://www.neurozal.ru,1.4980966,7.5025643,25.1,2.1988192,11.0061772,45.0,Pending,Mixed,Average,https://ai-apishka.ru/provider/neurozal,https://ai-apishka.ru/provider/neurozal,5.992,29.96
+79,6,reAPI,https://www.reapi.ai,1.5,7.5,25.0,2.8,14,30.0,Pending,Mixed,Average,https://reapi.ai/resources/gpt-6-2-vs-claude-opus-5-5,https://reapi.ai/resources/gpt-6-2-vs-claude-opus-5-5,6.00,30.00
+80,6,Straitly,https://www.straitly.ai,1.6,8,20.0,3.2,16,20.0,Pending,Mixed,Average,https://straitly.ai/models/gpt-6.2-sol,https://straitly.ai/models/claude-opus-5-5,6.40,32.00
+81,6,TTAPI,https://www.ttapi.io,1.6,8,20.0,4,20,0.0,Pending,Mixed,Average,https://ttapi.io/pricing,https://ttapi.io/pricing,6.40,32.00
+82,6,Router One,https://www.router.one,1.7,8.5,15.0,2.4,12,40.0,Pending,Mixed,Average,https://router.one/models,https://router.one/models,6.80,34.00
+83,6,TokenMix,https://www.tokenmix.ai,1.9,9.5,5.0,3.92,19.6,2.0,Pending,Mixed,Average,https://llminfo.org/models/gpt-6-2-sol,https://tokenmix.ai/models/anthropic/claude-opus-5-5,7.60,38.00
+84,6,QuickSilver Pro,https://www.quicksilverpro.io,2,10,0.0,1,5,75.0,Pending,Mixed,Average,https://quicksilverpro.io/,https://quicksilverpro.io/docs/models/,8.00,40.00
