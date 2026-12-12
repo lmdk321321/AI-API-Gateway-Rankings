@@ -550,6 +550,7 @@ In practice: pull out every site that is Real + Excellent + Very High and order 
 | Item | Definition |
 |:---|:---|
 | GPT 6.2 Sol baseline | OpenAI official price **$2 in / $10 out**. Standard real-time inference, input up to 272K context. |
+| GPT 6.3 Astra baseline | OpenAI official price **$8 in / $40 out**. Standard real-time inference, input up to 272K context. |
 | Claude Opus 5.5 baseline | Anthropic official price **$4 in / $20 out**. Standard real-time inference, 1M context. |
 | Discount | Savings = 1 − site price ÷ official price. One number per model: when input and output differ, the **larger discount** is shown and used for sorting. `At list` = official price, `Above` = priced above it. |
 | Cache hit rate | `Very High` ≥ 95%, `High` 80% to below 95%, `Average` below 80%. When both models are verifiable the lower tier wins. A cache-price discount is never treated as a hit rate. |
