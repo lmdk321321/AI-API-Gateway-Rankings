@@ -575,5 +575,5 @@ API Station prices come from its published model catalog. Its model, cache, and 
 
 ---
 
-<p align="center"><strong>AI API Gateway Rankings</strong> · making overseas AI API relays easier to compare</p>
+<p align="center"><strong>AI API Gateway Rankings</strong> · making AI API relays easier to compare</p>
 <p align="center"><a href="#ai-api-gateway-rankings">⬆ back to top</a></p>
