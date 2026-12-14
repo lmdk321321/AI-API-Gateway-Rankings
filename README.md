@@ -2,6 +2,7 @@
 <h1 align="center">AI API Gateway Rankings</h1>
 <p align="center"><strong>Compare AI API gateways worldwide by pricing and overall value.</strong></p>
 <p align="center"><strong>Prices in USD per 1M tokens</strong></p>
+<p align="center"><strong>Rankings last updated: December 14, 2026</strong></p>
 
 <p align="center">
   <a href="#tiers"><img alt="API relays: 84" src="https://img.shields.io/badge/Relays-84-377DFF?style=flat-square" /></a>
