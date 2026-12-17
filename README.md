@@ -339,7 +339,7 @@ Listings are free and ranks are unsponsored.
 <thead><tr><th scope="col" align="center">Rank</th><th scope="col" align="left">Website</th><th scope="col" align="left">Model</th><th scope="col" align="right">Actual Price (Input / Output)</th><th scope="col" align="right" class="list-price">vs.&nbsp;List&nbsp;Price</th></tr></thead>
 <tbody>
 <tr><td rowspan="3" align="center" class="relay-rank"><h3>49</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>Kunavo<br><a href="https://www.kunavo.com">www.<wbr>kunavo.<wbr>com</wbr></wbr></a></h3><span class="relay-ratings">⏳ Model check <strong>Pending</strong><br>👍 User feedback <strong>Good</strong><br>📊 Cache <strong>Average</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.80 / $4.00</strong></td><td align="right" class="relay-discount">Save <img src="assets/savings/60-0.png" alt="60.0%" width="56" height="16"></td></tr>
-<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$3.20 / $16.00</strong></td><td align="right" class="relay-discount">Save <img src="assets/savings/60-0.png" alt="60.0%" width="56" height="16"></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>Not listed</strong></td><td align="right" class="relay-discount">&mdash;</td></tr>
 <tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$2.80 / $14.00</strong></td><td align="right" class="relay-discount">Save <img src="assets/savings/30-0.png" alt="30.0%" width="56" height="16"></td></tr>
 </tbody>
 </table>
